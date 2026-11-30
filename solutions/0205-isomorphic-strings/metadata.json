@@ -13,7 +13,7 @@
   "runtime_display": "18 ms",
   "memory": 43212000,
   "memory_display": "43.2 MB",
-  "solution_count": 1,
+  "solution_count": 2,
   "solutions": [
     {
       "number": 1,
@@ -24,8 +24,8 @@
         "2205213044"
       ],
       "solution_hash": "3472436988a80c12790815fe8f4a812a8767abf3dfa6fecb9eab7236e48be889",
-      "approach_key": "two hash maps bijective mapping",
-      "approach_name": "Two Hash Maps / Bijective Mapping",
+      "approach_key": "bidirectional-character-mapping",
+      "approach_name": "Bi-directional Character Mapping",
       "runtime": 18,
       "runtime_display": "18 ms",
       "memory": 43212000,
@@ -49,6 +49,39 @@
         "time_explanation": "The algorithm processes the strings of length n in a single linear scan, performing constant O(1) average time map lookups and insertions at each character position.",
         "space_explanation": "The maximum number of entries in the two hash maps is upper-bounded by the fixed size of the valid ASCII character set (at most 256 unique keys), resulting in constant O(1) auxiliary space.",
         "key_takeaway": "Verifying a one-to-one (bijective) mapping between two domains requires checking constraints in both directions, which can be elegantly handled using two complementary hash maps."
+      }
+    },
+    {
+      "number": 2,
+      "filename": "solution-2.java",
+      "language": "Java",
+      "submission_id": "2205923017",
+      "submission_ids": [
+        "2205923017"
+      ],
+      "solution_hash": "40d7bfa727b761f847a45ab2810261dec2d010b7a275162ea84af8557c41c672",
+      "approach_key": "canonical-pattern-encoding",
+      "approach_name": "Canonical Pattern Encoding",
+      "runtime": 24,
+      "runtime_display": "24 ms",
+      "memory": 47120000,
+      "memory_display": "47.1 MB",
+      "analysis": {
+        "pattern": "String Transformation / Canonical Representation",
+        "problem_summary": "Check whether two strings share identical internal character repetition patterns.",
+        "intuition": "Two strings are isomorphic if and only if their characters repeat in the exact same position relative to their first appearance. By replacing each character with the index where it was first seen, we construct a normalized signature string. Two isomorphic strings will produce identical signatures.",
+        "approach": [
+          "Create a helper function that maps each character in a string to its first occurrence index using a hash map.",
+          "Iterate through the string, building a space-separated sequence of first-seen indices using a StringBuilder.",
+          "Generate canonical index signature strings for both string s and string t.",
+          "Compare the two generated signature strings for equality using standard string comparison."
+        ],
+        "why_it_works": "Replacing characters with their first occurrence index abstracts away character identities while perfectly preserving positional structure and repetition patterns.",
+        "time_complexity": "O(n)",
+        "space_complexity": "O(n)",
+        "key_takeaway": "Normalizing data into a canonical signature is a powerful technique for structural equality comparisons without direct pairwise mapping.",
+        "time_explanation": "Building each signature takes O(n) time, and comparing the two resulting strings of length O(n) takes O(n) time.",
+        "space_explanation": "Constructing the explicit canonical signature strings requires memory proportional to the string length n."
       }
     }
   ],

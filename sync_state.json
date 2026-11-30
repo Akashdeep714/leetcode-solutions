@@ -131,7 +131,8 @@
     "2202100057",
     "2202725734",
     "2204631833",
-    "2205213044"
+    "2205213044",
+    "2205923017"
   ],
   "historical_backfill": {
     "version": 6,
@@ -718,11 +719,12 @@
       "2202100057",
       "2202725734",
       "2204631833",
-      "2205213044"
+      "2205213044",
+      "2205923017"
     ],
     "day": "2026-11-29",
-    "problems_completed_today": 0,
-    "gemini_requests_used_today": 0,
+    "problems_completed_today": 1,
+    "gemini_requests_used_today": 1,
     "gemini_blocked_today": false,
     "pending_new_problems": [
       {
@@ -785,7 +787,7 @@
       "valid-mountain-array",
       "valid-palindrome"
     ],
-    "live_monitor_cursor": 67,
+    "live_monitor_cursor": 59,
     "gemini_api_key_fingerprint": "b62547aacf7d0e48c1cf0dad93162ba1eda08fd97d007a3ae0ece8ed317c2e75"
   }
 }

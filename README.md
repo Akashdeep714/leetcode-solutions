@@ -50,7 +50,7 @@
 | 189 | [Rotate Array](solutions/0189-rotate-array/) | 🟡 Medium | Java | 2 |
 | 202 | [Happy Number](solutions/0202-happy-number/) | 🟢 Easy | Java | 2 |
 | 203 | [Remove Linked List Elements](solutions/0203-remove-linked-list-elements/) | 🟢 Easy | Java | 1 |
-| 205 | [Isomorphic Strings](solutions/0205-isomorphic-strings/) | 🟢 Easy | Java | 1 |
+| 205 | [Isomorphic Strings](solutions/0205-isomorphic-strings/) | 🟢 Easy | Java | 2 |
 | 206 | [Reverse Linked List](solutions/0206-reverse-linked-list/) | 🟢 Easy | Java | 1 |
 | 209 | [Minimum Size Subarray Sum](solutions/0209-minimum-size-subarray-sum/) | 🟡 Medium | Java | 1 |
 | 217 | [Contains Duplicate](solutions/0217-contains-duplicate/) | 🟢 Easy | Java | 2 |
