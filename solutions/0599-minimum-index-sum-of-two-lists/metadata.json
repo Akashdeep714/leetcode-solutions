@@ -1,0 +1,57 @@
+{
+  "number": 599,
+  "title": "Minimum Index Sum of Two Lists",
+  "difficulty": "Easy",
+  "language": "Java",
+  "languages": [
+    "Java"
+  ],
+  "folder": "0599-minimum-index-sum-of-two-lists",
+  "slug": "minimum-index-sum-of-two-lists",
+  "submission_id": "2206617967",
+  "runtime": 10,
+  "runtime_display": "10 ms",
+  "memory": 47180000,
+  "memory_display": "47.2 MB",
+  "solution_count": 1,
+  "solutions": [
+    {
+      "number": 1,
+      "filename": "solution.java",
+      "language": "Java",
+      "submission_id": "2206617967",
+      "submission_ids": [
+        "2206617967"
+      ],
+      "solution_hash": "8a9a4066513bacca4a75e06994a08146109cb1d3603b71899d3cc3b5969b9bb7",
+      "approach_key": "hash table",
+      "approach_name": "Hash Table",
+      "runtime": 10,
+      "runtime_display": "10 ms",
+      "memory": 47180000,
+      "memory_display": "47.2 MB",
+      "analysis": {
+        "pattern": "Hash Table",
+        "problem_summary": "Given two lists of unique strings, find all common strings that achieve the minimum sum of their indices in the two lists.",
+        "intuition": "To find common strings and their index sums efficiently without a quadratic nested loop, we can store each string from the first list along with its index in a hash map. As we iterate through the second list, any string present in the hash map represents a common entry. By keeping track of the running minimum index sum, we can clear and reset our result list whenever a strictly smaller index sum is discovered, or append to it whenever an index sum matches the current minimum.",
+        "approach": [
+          "Initialize an empty `HashMap<String, Integer>` named `map` to map each string from `list1` to its index, and an `ArrayList<String>` named `result` to collect the common strings with the minimum index sum.",
+          "Iterate through `list1` using index `i` from `0` to `list1.length - 1` and insert each string and its index into `map`.",
+          "Initialize `minIndex` to `Integer.MAX_VALUE` to keep track of the lowest index sum found.",
+          "Iterate through `list2` using index `i` from `0` to `list2.length - 1`.",
+          "For each `list2[i]`, check if it exists in `map`. If found, calculate the index sum as `i + map.get(list2[i])`.",
+          "If the index sum is strictly less than `minIndex`, update `minIndex` to this new sum, reset `result` by creating a new `ArrayList`, and add `list2[i]` to `result`.",
+          "If the index sum is equal to `minIndex`, append `list2[i]` to `result`.",
+          "Copy the elements of `result` into a String array `ans` and return it."
+        ],
+        "why_it_works": "By mapping each string of `list1` to its index, checking if a string in `list2` is common takes average $O(1)$ time. Updating `minIndex` dynamically ensures that whenever a common string with a lower index sum is found, all previously saved strings with higher index sums are discarded by reinitializing `result`. Thus, after a single traversal of `list2`, `result` holds all common strings matching the minimal index sum.",
+        "time_complexity": "O(n + m)",
+        "space_complexity": "O(n)",
+        "time_explanation": "Populating the hash map takes $O(n)$ time for `list1` of length $n$, and searching each string of `list2` of length $m$ in the map takes $O(m)$ average time for strings of bounded length.",
+        "space_explanation": "The hash map stores all $n$ strings and indices from `list1`, while the result list stores at most $\\min(n, m)$ strings.",
+        "key_takeaway": "Using a hash table to map elements to their indices enables single-pass intersection checks and running minimum tracking in linear time."
+      }
+    }
+  ],
+  "historical_backfill_version": 6
+}
