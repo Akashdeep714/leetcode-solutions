@@ -628,6 +628,13 @@
         "frontendId": "219",
         "difficulty": "EASY",
         "lastSubmittedAt": "2026-12-01T15:52:01+00:00"
+      },
+      {
+        "titleSlug": "group-anagrams",
+        "title": "Group Anagrams",
+        "frontendId": "49",
+        "difficulty": "MEDIUM",
+        "lastSubmittedAt": "2026-12-02T16:44:30+00:00"
       }
     ],
     "problem_index": 20,
@@ -738,11 +745,19 @@
       "2205923017",
       "2206617967"
     ],
-    "day": "2026-12-01",
+    "day": "2026-12-03",
     "problems_completed_today": 0,
     "gemini_requests_used_today": 0,
     "gemini_blocked_today": false,
     "pending_new_problems": [
+      {
+        "titleSlug": "group-anagrams",
+        "title": "Group Anagrams",
+        "submission_ids": [
+          "2208066951"
+        ],
+        "last_seen_timestamp": 1796229869
+      },
       {
         "titleSlug": "contains-duplicate-ii",
         "title": "Contains Duplicate II",
@@ -812,7 +827,7 @@
       "valid-mountain-array",
       "valid-palindrome"
     ],
-    "live_monitor_cursor": 23,
+    "live_monitor_cursor": 12,
     "gemini_api_key_fingerprint": "b62547aacf7d0e48c1cf0dad93162ba1eda08fd97d007a3ae0ece8ed317c2e75"
   }
 }
