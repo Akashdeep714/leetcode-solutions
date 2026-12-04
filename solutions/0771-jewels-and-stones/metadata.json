@@ -1,0 +1,56 @@
+{
+  "number": 771,
+  "title": "Jewels and Stones",
+  "difficulty": "Easy",
+  "language": "Java",
+  "languages": [
+    "Java"
+  ],
+  "folder": "0771-jewels-and-stones",
+  "slug": "jewels-and-stones",
+  "submission_id": "2208827523",
+  "runtime": 1,
+  "runtime_display": "1 ms",
+  "memory": 42956000,
+  "memory_display": "43 MB",
+  "solution_count": 1,
+  "solutions": [
+    {
+      "number": 1,
+      "filename": "solution.java",
+      "language": "Java",
+      "submission_id": "2208827523",
+      "submission_ids": [
+        "2208827523"
+      ],
+      "solution_hash": "55e652f0617e2c61f1e0bcb902513bed74e719cd9c6cecf05769a1c945481928",
+      "approach_key": "hash table",
+      "approach_name": "Hash Table",
+      "runtime": 1,
+      "runtime_display": "1 ms",
+      "memory": 42956000,
+      "memory_display": "43 MB",
+      "analysis": {
+        "pattern": "Hash Table",
+        "problem_summary": "Count how many characters in a given string stones match any character present in another string jewels, considering case sensitivity.",
+        "intuition": "Checking whether each stone exists in the jewels string using direct string searching would require linear time per stone, resulting in a quadratic time complexity. By storing all jewel characters in a hash set first, membership checks are reduced to average constant time O(1). This allows us to count all valid jewels across the stones in a single linear pass.",
+        "approach": [
+          "Initialize an empty HashSet of characters named set.",
+          "Convert the jewels string into a character array and iterate through it, adding each character c into set.",
+          "Initialize an integer counter count to 0 to keep track of total jewels found.",
+          "Convert the stones string into a character array and iterate through each character stone.",
+          "For each stone, check if set.contains(stone) evaluates to true.",
+          "If the stone is found in set, increment count by 1.",
+          "Return count after iterating through all characters in stones."
+        ],
+        "why_it_works": "A HashSet relies on hashing to perform element insertions and lookups in average O(1) time. By pre-populating the set with characters from jewels, every subsequent stone check occurs independently and instantaneously. Incrementing count only when a stone exists in the set guarantees an accurate total count of jewel occurrences.",
+        "time_complexity": "O(n + m)",
+        "space_complexity": "O(n)",
+        "time_explanation": "Populating the set takes O(n) average time for jewels of length n, and checking each character in stones of length m takes O(1) average time per lookup, leading to O(n + m) overall time.",
+        "space_explanation": "The hash set stores up to n distinct characters from the jewels string, requiring O(n) auxiliary space.",
+        "key_takeaway": "Using a Hash Set to store target elements converts repetitive search operations from O(N) linear scans into O(1) average lookups, reducing the overall complexity of element matching from O(N × M) to O(N + M)."
+      }
+    }
+  ],
+  "historical_backfill_version": 6
+}

@@ -133,7 +133,8 @@
     "2204631833",
     "2205213044",
     "2205923017",
-    "2206617967"
+    "2206617967",
+    "2208827523"
   ],
   "historical_backfill": {
     "version": 6,
@@ -635,6 +636,13 @@
         "frontendId": "49",
         "difficulty": "MEDIUM",
         "lastSubmittedAt": "2026-12-02T16:44:30+00:00"
+      },
+      {
+        "titleSlug": "jewels-and-stones",
+        "title": "Jewels and Stones",
+        "frontendId": "771",
+        "difficulty": "EASY",
+        "lastSubmittedAt": "2026-12-03T17:46:09+00:00"
       }
     ],
     "problem_index": 20,
@@ -743,11 +751,12 @@
       "2204631833",
       "2205213044",
       "2205923017",
-      "2206617967"
+      "2206617967",
+      "2208827523"
     ],
     "day": "2026-12-03",
-    "problems_completed_today": 0,
-    "gemini_requests_used_today": 0,
+    "problems_completed_today": 1,
+    "gemini_requests_used_today": 1,
     "gemini_blocked_today": false,
     "pending_new_problems": [
       {
@@ -796,6 +805,7 @@
       "height-checker",
       "intersection-of-two-linked-lists",
       "isomorphic-strings",
+      "jewels-and-stones",
       "largest-number-at-least-twice-of-others",
       "linked-list-cycle",
       "linked-list-cycle-ii",
@@ -827,7 +837,7 @@
       "valid-mountain-array",
       "valid-palindrome"
     ],
-    "live_monitor_cursor": 12,
+    "live_monitor_cursor": 0,
     "gemini_api_key_fingerprint": "b62547aacf7d0e48c1cf0dad93162ba1eda08fd97d007a3ae0ece8ed317c2e75"
   }
 }

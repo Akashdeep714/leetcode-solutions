@@ -7,8 +7,8 @@
 
 | Metric | Count |
 |---|---:|
-| 🧩 Total Solved | **68** |
-| 🟢 Easy | **48** |
+| 🧩 Total Solved | **69** |
+| 🟢 Easy | **49** |
 | 🟡 Medium | **20** |
 | 🔴 Hard | **0** |
 
@@ -78,6 +78,7 @@
 | 707 | [Design Linked List](solutions/0707-design-linked-list/) | 🟡 Medium | Java | 1 |
 | 724 | [Find Pivot Index](solutions/0724-find-pivot-index/) | 🟢 Easy | Java | 2 |
 | 747 | [Largest Number At Least Twice of Others](solutions/0747-largest-number-at-least-twice-of-others/) | 🟢 Easy | Java | 1 |
+| 771 | [Jewels and Stones](solutions/0771-jewels-and-stones/) | 🟢 Easy | Java | 1 |
 | 905 | [Sort Array By Parity](solutions/0905-sort-array-by-parity/) | 🟢 Easy | Java | 4 |
 | 941 | [Valid Mountain Array](solutions/0941-valid-mountain-array/) | 🟢 Easy | Java | 1 |
 | 977 | [Squares of a Sorted Array](solutions/0977-squares-of-a-sorted-array/) | 🟢 Easy | Java | 2 |
