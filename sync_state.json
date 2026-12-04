@@ -134,6 +134,7 @@
     "2205213044",
     "2205923017",
     "2206617967",
+    "2208066951",
     "2208827523"
   ],
   "historical_backfill": {
@@ -752,21 +753,14 @@
       "2205213044",
       "2205923017",
       "2206617967",
+      "2208066951",
       "2208827523"
     ],
-    "day": "2026-12-03",
+    "day": "2026-12-04",
     "problems_completed_today": 1,
     "gemini_requests_used_today": 1,
     "gemini_blocked_today": false,
     "pending_new_problems": [
-      {
-        "titleSlug": "group-anagrams",
-        "title": "Group Anagrams",
-        "submission_ids": [
-          "2208066951"
-        ],
-        "last_seen_timestamp": 1796229869
-      },
       {
         "titleSlug": "contains-duplicate-ii",
         "title": "Contains Duplicate II",
@@ -801,6 +795,7 @@
       "find-the-index-of-the-first-occurrence-in-a-string",
       "first-unique-character-in-a-string",
       "flatten-a-multilevel-doubly-linked-list",
+      "group-anagrams",
       "happy-number",
       "height-checker",
       "intersection-of-two-linked-lists",
@@ -837,7 +832,7 @@
       "valid-mountain-array",
       "valid-palindrome"
     ],
-    "live_monitor_cursor": 0,
+    "live_monitor_cursor": 60,
     "gemini_api_key_fingerprint": "b62547aacf7d0e48c1cf0dad93162ba1eda08fd97d007a3ae0ece8ed317c2e75"
   }
 }

@@ -1,0 +1,57 @@
+{
+  "number": 49,
+  "title": "Group Anagrams",
+  "difficulty": "Medium",
+  "language": "Java",
+  "languages": [
+    "Java"
+  ],
+  "folder": "0049-group-anagrams",
+  "slug": "group-anagrams",
+  "submission_id": "2208066951",
+  "runtime": 8,
+  "runtime_display": "8 ms",
+  "memory": 49136000,
+  "memory_display": "49.1 MB",
+  "solution_count": 1,
+  "solutions": [
+    {
+      "number": 1,
+      "filename": "solution.java",
+      "language": "Java",
+      "submission_id": "2208066951",
+      "submission_ids": [
+        "2208066951"
+      ],
+      "solution_hash": "72d02f04fa75217b4dfd3823ba91abc1f0f9daaa18583ae6b66775a58aecd7e3",
+      "approach_key": "hash table string sorting",
+      "approach_name": "Hash Table & String Sorting",
+      "runtime": 8,
+      "runtime_display": "8 ms",
+      "memory": 49136000,
+      "memory_display": "49.1 MB",
+      "analysis": {
+        "pattern": "Hash Table & String Sorting",
+        "problem_summary": "Given an array of strings, group all words that are anagrams of each other together into a list of lists.",
+        "intuition": "Anagrams consist of the exact same characters with identical frequencies, differing only in character order. Consequently, sorting the characters of any anagram in a group will always produce the exact same sorted string. This sorted string acts as a canonical key or unique signature for the entire anagram group. By maintaining a hash map where this sorted signature maps to a list of original words, we can group all matching anagrams together efficiently in a single pass.",
+        "approach": [
+          "Initialize a hash map named `map` to map sorted canonical string keys to lists of original strings, and create an empty result list `ls`.",
+          "Iterate through each string `str` in the input array `strs`.",
+          "Convert `str` into a character array `ca` and sort it in ascending order using `Arrays.sort(ca)`.",
+          "Construct a new String `key` from the sorted character array `ca`.",
+          "Check if `key` exists in `map`; if absent, instantiate and insert a new `ArrayList` associated with `key`.",
+          "Append the original `str` to the list corresponding to `key` in `map`.",
+          "Iterate over the entries in `map` and collect each list of anagrams into the result list `ls`.",
+          "Return `ls` containing all grouped anagrams."
+        ],
+        "why_it_works": "Sorting a string produces a unique representation based solely on its character composition. Two strings are anagrams if and only if their sorted character sequences are identical. By using the sorted sequence as a key in a hash map, every string is routed to the exact bucket corresponding to its anagram group, ensuring both completeness (all anagrams share the same key) and correctness (non-anagrams yield different keys).",
+        "time_complexity": "O(N * K log K)",
+        "space_complexity": "O(N * K)",
+        "time_explanation": "For N strings of maximum length K, sorting each string takes O(K log K) time, resulting in an overall runtime of O(N * K log K).",
+        "space_explanation": "The hash map and result list store all N strings of length up to K, requiring O(N * K) space.",
+        "key_takeaway": "Using a normalized canonical representation (such as a sorted string) as a hash map key is a standard, powerful technique for grouping items that share an equivalence relation."
+      }
+    }
+  ],
+  "historical_backfill_version": 6
+}

@@ -7,9 +7,9 @@
 
 | Metric | Count |
 |---|---:|
-| 🧩 Total Solved | **69** |
+| 🧩 Total Solved | **70** |
 | 🟢 Easy | **49** |
-| 🟡 Medium | **20** |
+| 🟡 Medium | **21** |
 | 🔴 Hard | **0** |
 
 ---
@@ -31,6 +31,7 @@
 | 28 | [Find the Index of the First Occurrence in a String](solutions/0028-find-the-index-of-the-first-occurrence-in-a-string/) | 🟢 Easy | Java | 1 |
 | 36 | [Valid Sudoku](solutions/0036-valid-sudoku/) | 🟡 Medium | Java | 1 |
 | 48 | [Rotate Image](solutions/0048-rotate-image/) | 🟡 Medium | Java | 2 |
+| 49 | [Group Anagrams](solutions/0049-group-anagrams/) | 🟡 Medium | Java | 1 |
 | 54 | [Spiral Matrix](solutions/0054-spiral-matrix/) | 🟡 Medium | Java | 1 |
 | 61 | [Rotate List](solutions/0061-rotate-list/) | 🟡 Medium | Java | 1 |
 | 66 | [Plus One](solutions/0066-plus-one/) | 🟢 Easy | Java | 1 |
