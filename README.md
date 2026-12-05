@@ -7,9 +7,9 @@
 
 | Metric | Count |
 |---|---:|
-| 🧩 Total Solved | **70** |
+| 🧩 Total Solved | **71** |
 | 🟢 Easy | **49** |
-| 🟡 Medium | **21** |
+| 🟡 Medium | **22** |
 | 🔴 Hard | **0** |
 
 ---
@@ -63,6 +63,7 @@
 | 283 | [Move Zeroes](solutions/0283-move-zeroes/) | 🟢 Easy | Java | 2 |
 | 328 | [Odd Even Linked List](solutions/0328-odd-even-linked-list/) | 🟡 Medium | Java | 1 |
 | 344 | [Reverse String](solutions/0344-reverse-string/) | 🟢 Easy | Java | 1 |
+| 347 | [Top K Frequent Elements](solutions/0347-top-k-frequent-elements/) | 🟡 Medium | Java | 1 |
 | 349 | [Intersection of Two Arrays](solutions/0349-intersection-of-two-arrays/) | 🟢 Easy | Java | 1 |
 | 350 | [Intersection of Two Arrays II](solutions/0350-intersection-of-two-arrays-ii/) | 🟢 Easy | Java | 2 |
 | 387 | [First Unique Character in a String](solutions/0387-first-unique-character-in-a-string/) | 🟢 Easy | Java | 1 |

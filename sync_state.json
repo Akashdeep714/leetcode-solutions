@@ -135,7 +135,8 @@
     "2205923017",
     "2206617967",
     "2208066951",
-    "2208827523"
+    "2208827523",
+    "2210204422"
   ],
   "historical_backfill": {
     "version": 6,
@@ -644,6 +645,20 @@
         "frontendId": "771",
         "difficulty": "EASY",
         "lastSubmittedAt": "2026-12-03T17:46:09+00:00"
+      },
+      {
+        "titleSlug": "4sum-ii",
+        "title": "4Sum II",
+        "frontendId": "454",
+        "difficulty": "MEDIUM",
+        "lastSubmittedAt": "2026-12-04T17:12:37+00:00"
+      },
+      {
+        "titleSlug": "top-k-frequent-elements",
+        "title": "Top K Frequent Elements",
+        "frontendId": "347",
+        "difficulty": "MEDIUM",
+        "lastSubmittedAt": "2026-12-05T16:38:47+00:00"
       }
     ],
     "problem_index": 20,
@@ -754,13 +769,22 @@
       "2205923017",
       "2206617967",
       "2208066951",
-      "2208827523"
+      "2208827523",
+      "2210204422"
     ],
-    "day": "2026-12-04",
+    "day": "2026-12-05",
     "problems_completed_today": 1,
     "gemini_requests_used_today": 1,
     "gemini_blocked_today": false,
     "pending_new_problems": [
+      {
+        "titleSlug": "4sum-ii",
+        "title": "4Sum II",
+        "submission_ids": [
+          "2209499809"
+        ],
+        "last_seen_timestamp": 1796404357
+      },
       {
         "titleSlug": "contains-duplicate-ii",
         "title": "Contains Duplicate II",
@@ -827,12 +851,13 @@
       "spiral-matrix",
       "string-to-integer-atoi",
       "third-maximum-number",
+      "top-k-frequent-elements",
       "two-sum-ii-input-array-is-sorted",
       "valid-anagram",
       "valid-mountain-array",
       "valid-palindrome"
     ],
-    "live_monitor_cursor": 60,
+    "live_monitor_cursor": 46,
     "gemini_api_key_fingerprint": "b62547aacf7d0e48c1cf0dad93162ba1eda08fd97d007a3ae0ece8ed317c2e75"
   }
 }

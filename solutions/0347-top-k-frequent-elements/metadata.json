@@ -1,0 +1,55 @@
+{
+  "number": 347,
+  "title": "Top K Frequent Elements",
+  "difficulty": "Medium",
+  "language": "Java",
+  "languages": [
+    "Java"
+  ],
+  "folder": "0347-top-k-frequent-elements",
+  "slug": "top-k-frequent-elements",
+  "submission_id": "2210204422",
+  "runtime": 16,
+  "runtime_display": "16 ms",
+  "memory": 46772000,
+  "memory_display": "46.8 MB",
+  "solution_count": 1,
+  "solutions": [
+    {
+      "number": 1,
+      "filename": "solution.java",
+      "language": "Java",
+      "submission_id": "2210204422",
+      "submission_ids": [
+        "2210204422"
+      ],
+      "solution_hash": "7af5dfdfd152cebbfaf6ee496d442922a7c9bff8468ac6ae9dafad87efce8ba7",
+      "approach_key": "hash map min heap",
+      "approach_name": "Hash Map + Min-Heap",
+      "runtime": 16,
+      "runtime_display": "16 ms",
+      "memory": 46772000,
+      "memory_display": "46.8 MB",
+      "analysis": {
+        "pattern": "Hash Map + Min-Heap",
+        "problem_summary": "Given an integer array nums and an integer k, return the k most frequent elements in any order.",
+        "intuition": "To find the k most frequent numbers, we first need to count how many times each number appears using a hash map. Instead of sorting all unique elements by frequency, we can maintain a min-heap bounded to size k. By ordering elements in the heap by their mapped frequencies, the element with the lowest frequency among the candidates remains at the top. Whenever the heap size exceeds k, popping the top element discards the element with the smallest frequency seen so far. After examining all unique numbers, the heap naturally retains only the k elements with the highest frequencies.",
+        "approach": [
+          "Iterate through nums and populate a HashMap named map to store each number and its occurrence count.",
+          "Initialize a PriorityQueue named heap configured as a min-heap using a custom comparator (e1, e2) -> map.get(e1) - map.get(e2) that sorts numbers by frequency in ascending order.",
+          "Iterate through each unique element in map.keySet().",
+          "Add each unique element to heap, and if heap.size() exceeds k, immediately call heap.poll() to evict the element with the lowest frequency.",
+          "Allocate an integer array res of size k.",
+          "Extract all k elements remaining in heap into res and return the result array."
+        ],
+        "why_it_works": "The min-heap enforces an invariant where it stores at most k elements, with the top element always representing the lowest frequency currently in the heap. Whenever a (k + 1)-th element is added, polling the min-heap immediately discards the element with the lowest frequency among the set. Once all unique elements from the hash map are processed, the elements remaining in the min-heap are guaranteed to be the k elements with the highest overall frequencies.",
+        "time_complexity": "O(n log k)",
+        "space_complexity": "O(n)",
+        "key_takeaway": "When finding the top k elements by a specific property, pairing a Hash Map for counting with a bounded Min-Heap of size k keeps the time complexity down to O(n log k) by evicting low-ranked candidates on the fly.",
+        "time_explanation": "Populating the frequency map takes O(n) time, and inserting each of the unique elements into a heap of size at most k takes O(n log k) time in the worst case.",
+        "space_explanation": "The hash map stores up to n unique elements and the priority queue holds at most k + 1 elements, requiring O(n) space overall."
+      }
+    }
+  ],
+  "historical_backfill_version": 6
+}
