@@ -1,0 +1,56 @@
+{
+  "number": 219,
+  "title": "Contains Duplicate II",
+  "difficulty": "Easy",
+  "language": "Java",
+  "languages": [
+    "Java"
+  ],
+  "folder": "0219-contains-duplicate-ii",
+  "slug": "contains-duplicate-ii",
+  "submission_id": "2207295411",
+  "runtime": 30,
+  "runtime_display": "30 ms",
+  "memory": 124208000,
+  "memory_display": "124.2 MB",
+  "solution_count": 1,
+  "solutions": [
+    {
+      "number": 1,
+      "filename": "solution.java",
+      "language": "Java",
+      "submission_id": "2207295411",
+      "submission_ids": [
+        "2207295411"
+      ],
+      "solution_hash": "2539501dceb046a350d479296da5ec5ae4ba33e52d626e4fa6f948138356d11f",
+      "approach_key": "hash table",
+      "approach_name": "Hash Table",
+      "runtime": 30,
+      "runtime_display": "30 ms",
+      "memory": 124208000,
+      "memory_display": "124.2 MB",
+      "analysis": {
+        "pattern": "Hash Table",
+        "problem_summary": "Determine if an array nums contains two equal elements at distinct indices i and j such that the absolute difference between their indices is at most k.",
+        "intuition": "To determine if a duplicate element exists within distance k, we only need to compare each element with its most recent occurrence. As we iterate through the array from left to right, storing the latest index of each number in a hash map allows us to check the smallest distance to a previously seen duplicate in constant time. If the distance between the current index and the recorded index is at most k, we immediately confirm a valid pair. Updating the map with the current index on every step ensures that subsequent checks for that same value always use the closest possible previous index.",
+        "approach": [
+          "Initialize an empty hash map `map` to store each element of `nums` as a key and its most recent index as the value.",
+          "Loop through the array `nums` using an index variable `i` from `0` to `nums.length - 1`.",
+          "For the current element `nums[i]`, check if it already exists as a key in `map`.",
+          "If `nums[i]` exists in `map`, retrieve its previous index and compute the difference `diff = i - map.get(nums[i])`.",
+          "Check if `diff <= k`; if it is, return `true` immediately.",
+          "Insert or update the entry `(nums[i], i)` in `map` so it stores the most recent index of `nums[i]`.",
+          "If the loop finishes without finding any duplicate pair satisfying `diff <= k`, return `false`."
+        ],
+        "why_it_works": "Because the loop moves monotonically from left to right, `map.get(nums[i])` always retrieves the nearest prior index of `nums[i]`. Thus, `i - map.get(nums[i])` yields the minimal index difference between the current position and any previous occurrence of that value. If this minimal difference exceeds `k`, no older occurrence of the same value could satisfy the distance bound either, guaranteeing that checking only the most recent occurrence is necessary and sufficient.",
+        "time_complexity": "O(n)",
+        "space_complexity": "O(n)",
+        "key_takeaway": "Using a hash map to map values to their most recent indices allows instant lookup of the smallest index distance between duplicate elements during a single linear scan.",
+        "time_explanation": "We perform a single pass over the array of length n, executing average O(1) hash map operations at each element.",
+        "space_explanation": "In the worst case where all elements in nums are distinct, the hash map will store up to n key-value pairs."
+      }
+    }
+  ],
+  "historical_backfill_version": 6
+}

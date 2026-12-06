@@ -134,6 +134,7 @@
     "2205213044",
     "2205923017",
     "2206617967",
+    "2207295411",
     "2208066951",
     "2208827523",
     "2209499809",
@@ -769,24 +770,17 @@
       "2205213044",
       "2205923017",
       "2206617967",
+      "2207295411",
       "2208066951",
       "2208827523",
       "2209499809",
       "2210204422"
     ],
-    "day": "2026-12-05",
-    "problems_completed_today": 2,
-    "gemini_requests_used_today": 2,
+    "day": "2026-12-06",
+    "problems_completed_today": 1,
+    "gemini_requests_used_today": 1,
     "gemini_blocked_today": false,
     "pending_new_problems": [
-      {
-        "titleSlug": "contains-duplicate-ii",
-        "title": "Contains Duplicate II",
-        "submission_ids": [
-          "2207295411"
-        ],
-        "last_seen_timestamp": 1796140321
-      },
       {
         "titleSlug": "merge-sorted-array",
         "title": "Merge Sorted Array",
@@ -803,6 +797,7 @@
       "add-two-numbers",
       "array-partition",
       "check-if-n-and-its-double-exist",
+      "contains-duplicate-ii",
       "copy-list-with-random-pointer",
       "delete-node-in-a-linked-list",
       "design-hashmap",
@@ -852,7 +847,7 @@
       "valid-mountain-array",
       "valid-palindrome"
     ],
-    "live_monitor_cursor": 32,
+    "live_monitor_cursor": 18,
     "gemini_api_key_fingerprint": "b62547aacf7d0e48c1cf0dad93162ba1eda08fd97d007a3ae0ece8ed317c2e75"
   }
 }
