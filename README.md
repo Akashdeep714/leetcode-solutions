@@ -7,9 +7,9 @@
 
 | Metric | Count |
 |---|---:|
-| 🧩 Total Solved | **71** |
+| 🧩 Total Solved | **72** |
 | 🟢 Easy | **49** |
-| 🟡 Medium | **22** |
+| 🟡 Medium | **23** |
 | 🔴 Hard | **0** |
 
 ---
@@ -70,6 +70,7 @@
 | 414 | [Third Maximum Number](solutions/0414-third-maximum-number/) | 🟢 Easy | Java | 2 |
 | 430 | [Flatten a Multilevel Doubly Linked List](solutions/0430-flatten-a-multilevel-doubly-linked-list/) | 🟡 Medium | Java | 1 |
 | 448 | [Find All Numbers Disappeared in an Array](solutions/0448-find-all-numbers-disappeared-in-an-array/) | 🟢 Easy | Java | 2 |
+| 454 | [4Sum II](solutions/0454-4sum-ii/) | 🟡 Medium | Java | 1 |
 | 485 | [Max Consecutive Ones](solutions/0485-max-consecutive-ones/) | 🟢 Easy | Java | 1 |
 | 498 | [Diagonal Traverse](solutions/0498-diagonal-traverse/) | 🟡 Medium | Java | 2 |
 | 557 | [Reverse Words in a String III](solutions/0557-reverse-words-in-a-string-iii/) | 🟢 Easy | Java | 1 |
