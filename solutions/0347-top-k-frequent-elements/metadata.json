@@ -13,7 +13,7 @@
   "runtime_display": "16 ms",
   "memory": 46772000,
   "memory_display": "46.8 MB",
-  "solution_count": 1,
+  "solution_count": 2,
   "solutions": [
     {
       "number": 1,
@@ -24,8 +24,8 @@
         "2210204422"
       ],
       "solution_hash": "7af5dfdfd152cebbfaf6ee496d442922a7c9bff8468ac6ae9dafad87efce8ba7",
-      "approach_key": "hash map min heap",
-      "approach_name": "Hash Map + Min-Heap",
+      "approach_key": "hashmap-min-heap",
+      "approach_name": "HashMap with Min-Heap",
       "runtime": 16,
       "runtime_display": "16 ms",
       "memory": 46772000,
@@ -48,6 +48,39 @@
         "key_takeaway": "When finding the top k elements by a specific property, pairing a Hash Map for counting with a bounded Min-Heap of size k keeps the time complexity down to O(n log k) by evicting low-ranked candidates on the fly.",
         "time_explanation": "Populating the frequency map takes O(n) time, and inserting each of the unique elements into a heap of size at most k takes O(n log k) time in the worst case.",
         "space_explanation": "The hash map stores up to n unique elements and the priority queue holds at most k + 1 elements, requiring O(n) space overall."
+      }
+    },
+    {
+      "number": 2,
+      "filename": "solution-2.java",
+      "language": "Java",
+      "submission_id": "2210890117",
+      "submission_ids": [
+        "2210890117"
+      ],
+      "solution_hash": "dddfe5c52ec871ec97cc6934f002da3e85d4735cb006e23e49d31ab4a5bddde0",
+      "approach_key": "hashmap-bucket-sort",
+      "approach_name": "HashMap with Bucket Sort",
+      "runtime": 18,
+      "runtime_display": "18 ms",
+      "memory": 46888000,
+      "memory_display": "46.9 MB",
+      "analysis": {
+        "pattern": "Bucket Sort",
+        "problem_summary": "Find the k most frequent elements in an integer array.",
+        "intuition": "The maximum possible frequency of any element in an array of size n is n. By treating frequencies as array indices (buckets), we can bucket-sort elements by frequency and iterate backwards from the highest frequency to collect the top k elements in linear time.",
+        "approach": [
+          "Count element frequencies using a HashMap while tracking the maximum frequency observed.",
+          "Create an array of buckets (lists) of size `maxFrequency + 1`, where index `i` stores all numbers with frequency `i`.",
+          "Populate the buckets with numbers according to their frequency from the map.",
+          "Iterate through the bucket array from highest frequency down to 1, collecting elements until k elements are retrieved."
+        ],
+        "why_it_works": "Because frequencies are discrete integer values bounded between 1 and n, bucket indexing sorts unique elements by frequency in O(n) time without comparison sorting.",
+        "time_complexity": "O(n)",
+        "space_complexity": "O(n)",
+        "key_takeaway": "When sorting elements by bounded integer frequencies (where frequency <= n), Bucket Sort achieves true linear O(n) time.",
+        "time_explanation": "Building the frequency map takes O(n) time. Populating the bucket array takes O(u) time for u unique numbers. Iterating backwards through buckets takes O(n) time total. Overall time complexity is linear O(n).",
+        "space_explanation": "The HashMap uses O(u) space and the bucket array uses O(n) space to store lists holding at most n total elements across all buckets. Total auxiliary space is O(n)."
       }
     }
   ],
