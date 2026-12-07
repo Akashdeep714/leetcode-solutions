@@ -7,9 +7,9 @@
 
 | Metric | Count |
 |---|---:|
-| 🧩 Total Solved | **73** |
+| 🧩 Total Solved | **74** |
 | 🟢 Easy | **50** |
-| 🟡 Medium | **23** |
+| 🟡 Medium | **24** |
 | 🔴 Hard | **0** |
 
 ---
@@ -67,6 +67,7 @@
 | 347 | [Top K Frequent Elements](solutions/0347-top-k-frequent-elements/) | 🟡 Medium | Java | 2 |
 | 349 | [Intersection of Two Arrays](solutions/0349-intersection-of-two-arrays/) | 🟢 Easy | Java | 1 |
 | 350 | [Intersection of Two Arrays II](solutions/0350-intersection-of-two-arrays-ii/) | 🟢 Easy | Java | 2 |
+| 380 | [Insert Delete GetRandom O(1)](solutions/0380-insert-delete-getrandom-o-1/) | 🟡 Medium | Java | 1 |
 | 387 | [First Unique Character in a String](solutions/0387-first-unique-character-in-a-string/) | 🟢 Easy | Java | 1 |
 | 414 | [Third Maximum Number](solutions/0414-third-maximum-number/) | 🟢 Easy | Java | 2 |
 | 430 | [Flatten a Multilevel Doubly Linked List](solutions/0430-flatten-a-multilevel-doubly-linked-list/) | 🟡 Medium | Java | 1 |

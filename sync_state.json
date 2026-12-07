@@ -139,7 +139,8 @@
     "2208827523",
     "2209499809",
     "2210204422",
-    "2210890117"
+    "2210890117",
+    "2211652424"
   ],
   "historical_backfill": {
     "version": 6,
@@ -662,6 +663,13 @@
         "frontendId": "347",
         "difficulty": "MEDIUM",
         "lastSubmittedAt": "2026-12-05T16:38:47+00:00"
+      },
+      {
+        "titleSlug": "insert-delete-getrandom-o1",
+        "title": "Insert Delete GetRandom O(1)",
+        "frontendId": "380",
+        "difficulty": "MEDIUM",
+        "lastSubmittedAt": "2026-12-07T16:11:38+00:00"
       }
     ],
     "problem_index": 20,
@@ -776,11 +784,12 @@
       "2208827523",
       "2209499809",
       "2210204422",
-      "2210890117"
+      "2210890117",
+      "2211652424"
     ],
     "day": "2026-12-07",
-    "problems_completed_today": 0,
-    "gemini_requests_used_today": 0,
+    "problems_completed_today": 1,
+    "gemini_requests_used_today": 1,
     "gemini_blocked_today": false,
     "pending_new_problems": [
       {
@@ -814,6 +823,7 @@
       "group-anagrams",
       "happy-number",
       "height-checker",
+      "insert-delete-getrandom-o1",
       "intersection-of-two-linked-lists",
       "isomorphic-strings",
       "jewels-and-stones",
@@ -849,7 +859,7 @@
       "valid-mountain-array",
       "valid-palindrome"
     ],
-    "live_monitor_cursor": 50,
+    "live_monitor_cursor": 35,
     "gemini_api_key_fingerprint": "b62547aacf7d0e48c1cf0dad93162ba1eda08fd97d007a3ae0ece8ed317c2e75"
   }
 }
