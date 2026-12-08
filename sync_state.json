@@ -140,7 +140,8 @@
     "2209499809",
     "2210204422",
     "2210890117",
-    "2211652424"
+    "2211652424",
+    "2212600627"
   ],
   "historical_backfill": {
     "version": 6,
@@ -670,6 +671,13 @@
         "frontendId": "380",
         "difficulty": "MEDIUM",
         "lastSubmittedAt": "2026-12-07T16:11:38+00:00"
+      },
+      {
+        "titleSlug": "longest-substring-without-repeating-characters",
+        "title": "Longest Substring Without Repeating Characters",
+        "frontendId": "3",
+        "difficulty": "MEDIUM",
+        "lastSubmittedAt": "2026-12-08T18:08:37+00:00"
       }
     ],
     "problem_index": 20,
@@ -785,11 +793,12 @@
       "2209499809",
       "2210204422",
       "2210890117",
-      "2211652424"
+      "2211652424",
+      "2212600627"
     ],
     "day": "2026-12-08",
-    "problems_completed_today": 0,
-    "gemini_requests_used_today": 0,
+    "problems_completed_today": 1,
+    "gemini_requests_used_today": 1,
     "gemini_blocked_today": false,
     "pending_new_problems": [
       {
@@ -831,6 +840,7 @@
       "linked-list-cycle",
       "linked-list-cycle-ii",
       "longest-common-prefix",
+      "longest-substring-without-repeating-characters",
       "merge-two-sorted-lists",
       "minimum-index-sum-of-two-lists",
       "minimum-size-subarray-sum",
@@ -859,7 +869,7 @@
       "valid-mountain-array",
       "valid-palindrome"
     ],
-    "live_monitor_cursor": 20,
+    "live_monitor_cursor": 4,
     "gemini_api_key_fingerprint": "b62547aacf7d0e48c1cf0dad93162ba1eda08fd97d007a3ae0ece8ed317c2e75"
   }
 }

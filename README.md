@@ -7,9 +7,9 @@
 
 | Metric | Count |
 |---|---:|
-| 🧩 Total Solved | **74** |
+| 🧩 Total Solved | **75** |
 | 🟢 Easy | **50** |
-| 🟡 Medium | **24** |
+| 🟡 Medium | **25** |
 | 🔴 Hard | **0** |
 
 ---
@@ -20,6 +20,7 @@
 |---:|---|---|---|---:|
 | 1 | [Two Sum](solutions/0001-two-sum/) | 🟢 Easy | Java | 2 |
 | 2 | [Add Two Numbers](solutions/0002-add-two-numbers/) | 🟡 Medium | Java | 1 |
+| 3 | [Longest Substring Without Repeating Characters](solutions/0003-longest-substring-without-repeating-characters/) | 🟡 Medium | Java | 1 |
 | 7 | [Reverse Integer](solutions/0007-reverse-integer/) | 🟡 Medium | Java | 1 |
 | 8 | [String to Integer (atoi)](solutions/0008-string-to-integer-atoi/) | 🟡 Medium | Java | 1 |
 | 9 | [Palindrome Number](solutions/0009-palindrome-number/) | 🟢 Easy | Java | 1 |
