@@ -7,9 +7,9 @@
 
 | Metric | Count |
 |---|---:|
-| 🧩 Total Solved | **75** |
+| 🧩 Total Solved | **76** |
 | 🟢 Easy | **50** |
-| 🟡 Medium | **25** |
+| 🟡 Medium | **26** |
 | 🔴 Hard | **0** |
 
 ---
@@ -79,6 +79,7 @@
 | 557 | [Reverse Words in a String III](solutions/0557-reverse-words-in-a-string-iii/) | 🟢 Easy | Java | 1 |
 | 561 | [Array Partition](solutions/0561-array-partition/) | 🟢 Easy | Java | 2 |
 | 599 | [Minimum Index Sum of Two Lists](solutions/0599-minimum-index-sum-of-two-lists/) | 🟢 Easy | Java | 1 |
+| 652 | [Find Duplicate Subtrees](solutions/0652-find-duplicate-subtrees/) | 🟡 Medium | Java | 1 |
 | 705 | [Design HashSet](solutions/0705-design-hashset/) | 🟢 Easy | Java | 1 |
 | 706 | [Design HashMap](solutions/0706-design-hashmap/) | 🟢 Easy | Java | 1 |
 | 707 | [Design Linked List](solutions/0707-design-linked-list/) | 🟡 Medium | Java | 1 |
