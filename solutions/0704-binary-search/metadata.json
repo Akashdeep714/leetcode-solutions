@@ -1,0 +1,56 @@
+{
+  "number": 704,
+  "title": "Binary Search",
+  "difficulty": "Easy",
+  "language": "Java",
+  "languages": [
+    "Java"
+  ],
+  "folder": "0704-binary-search",
+  "slug": "binary-search",
+  "submission_id": "2214140637",
+  "runtime": 0,
+  "runtime_display": "0 ms",
+  "memory": 47948000,
+  "memory_display": "47.9 MB",
+  "solution_count": 1,
+  "solutions": [
+    {
+      "number": 1,
+      "filename": "solution.java",
+      "language": "Java",
+      "submission_id": "2214140637",
+      "submission_ids": [
+        "2214140637"
+      ],
+      "solution_hash": "45e0d302b8e0e0e2269844922d5f93d34dbe9f643cad2ccd7affcd4000b4ebf9",
+      "approach_key": "binary search",
+      "approach_name": "Binary Search",
+      "runtime": 0,
+      "runtime_display": "0 ms",
+      "memory": 47948000,
+      "memory_display": "47.9 MB",
+      "analysis": {
+        "pattern": "Binary Search",
+        "problem_summary": "Given a sorted array of unique integers `nums` and a `target` value, return the index of `target` if it exists in `nums`, or `-1` if it does not.",
+        "intuition": "Because `nums` is sorted in ascending order, we do not need to scan elements one by one. By checking the middle element `nums[mid]`, we can determine whether `target` lies at `mid`, in the left sub-array, or in the right sub-array. If `target > nums[mid]`, then `target` cannot be at `mid` or anywhere to its left, allowing us to safely discard the entire left half by setting `left = mid + 1`. Conversely, if `target < nums[mid]`, we eliminate the right half by setting `right = mid - 1`. Halving the search region in each step allows us to locate the target or confirm its absence in logarithmic time.",
+        "approach": [
+          "Initialize two pointers, `left = 0` and `right = nums.length - 1`, defining the bounds of the active search range.",
+          "Enter a `while` loop that continues as long as `left <= right`.",
+          "Calculate the middle index of the current range: `mid = (left + right) / 2`.",
+          "Check if `nums[mid]` equals `target`; if so, immediately return `mid`.",
+          "If `target > nums[mid]`, eliminate `mid` and all elements to its left by setting `left = mid + 1`.",
+          "If `target < nums[mid]`, eliminate `mid` and all elements to its right by setting `right = mid - 1`.",
+          "If the loop exits because `left > right`, `target` is not present in the array, so return `-1`."
+        ],
+        "why_it_works": "The algorithm maintains the invariant that if `target` exists in `nums`, its index must lie within the inclusive range `[left, right]`. At each step, comparing `target` to `nums[mid]` either identifies the index directly or leverages the sorted property of `nums` to eliminate half of the remaining range without skipping potential matches. Because the range size decreases by at least half every iteration, the algorithm either locates `target` or shrinks the range to zero (`left > right`), correctly concluding that `target` is absent.",
+        "time_complexity": "O(log n)",
+        "space_complexity": "O(1)",
+        "key_takeaway": "Searching in a pre-sorted array can be done in O(log n) time by using binary search to repeatedly eliminate half of the remaining search range based on a middle element comparison.",
+        "time_explanation": "Each iteration of the loop reduces the search interval size `[left, right]` by roughly half, running in at most O(log n) steps for an array of size n.",
+        "space_explanation": "The implementation only uses a fixed number of pointer variables (`left`, `right`, `mid`) without allocating additional data structures."
+      }
+    }
+  ],
+  "historical_backfill_version": 6
+}
