@@ -144,7 +144,8 @@
     "2212600627",
     "2213338762",
     "2213340712",
-    "2214140637"
+    "2214140637",
+    "2215524812"
   ],
   "historical_backfill": {
     "version": 6,
@@ -695,6 +696,13 @@
         "frontendId": "704",
         "difficulty": "EASY",
         "lastSubmittedAt": "2026-12-10T16:54:32+00:00"
+      },
+      {
+        "titleSlug": "find-first-and-last-position-of-element-in-sorted-array",
+        "title": "Find First and Last Position of Element in Sorted Array",
+        "frontendId": "34",
+        "difficulty": "MEDIUM",
+        "lastSubmittedAt": "2026-12-12T15:56:11+00:00"
       }
     ],
     "problem_index": 20,
@@ -814,11 +822,12 @@
       "2212600627",
       "2213338762",
       "2213340712",
-      "2214140637"
+      "2214140637",
+      "2215524812"
     ],
     "day": "2026-12-12",
-    "problems_completed_today": 0,
-    "gemini_requests_used_today": 0,
+    "problems_completed_today": 1,
+    "gemini_requests_used_today": 1,
     "gemini_blocked_today": false,
     "pending_new_problems": [
       {
@@ -847,6 +856,7 @@
       "diagonal-traverse",
       "find-all-numbers-disappeared-in-an-array",
       "find-duplicate-subtrees",
+      "find-first-and-last-position-of-element-in-sorted-array",
       "find-pivot-index",
       "find-the-index-of-the-first-occurrence-in-a-string",
       "first-unique-character-in-a-string",
@@ -891,7 +901,7 @@
       "valid-mountain-array",
       "valid-palindrome"
     ],
-    "live_monitor_cursor": 54,
+    "live_monitor_cursor": 35,
     "gemini_api_key_fingerprint": "b62547aacf7d0e48c1cf0dad93162ba1eda08fd97d007a3ae0ece8ed317c2e75"
   }
 }

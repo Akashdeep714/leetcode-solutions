@@ -7,9 +7,9 @@
 
 | Metric | Count |
 |---|---:|
-| 🧩 Total Solved | **77** |
+| 🧩 Total Solved | **78** |
 | 🟢 Easy | **51** |
-| 🟡 Medium | **26** |
+| 🟡 Medium | **27** |
 | 🔴 Hard | **0** |
 
 ---
@@ -30,6 +30,7 @@
 | 26 | [Remove Duplicates from Sorted Array](solutions/0026-remove-duplicates-from-sorted-array/) | 🟢 Easy | Java | 1 |
 | 27 | [Remove Element](solutions/0027-remove-element/) | 🟢 Easy | Java | 2 |
 | 28 | [Find the Index of the First Occurrence in a String](solutions/0028-find-the-index-of-the-first-occurrence-in-a-string/) | 🟢 Easy | Java | 1 |
+| 34 | [Find First and Last Position of Element in Sorted Array](solutions/0034-find-first-and-last-position-of-element-in-sorted-array/) | 🟡 Medium | Java | 1 |
 | 36 | [Valid Sudoku](solutions/0036-valid-sudoku/) | 🟡 Medium | Java | 1 |
 | 48 | [Rotate Image](solutions/0048-rotate-image/) | 🟡 Medium | Java | 2 |
 | 49 | [Group Anagrams](solutions/0049-group-anagrams/) | 🟡 Medium | Java | 1 |
