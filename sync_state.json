@@ -145,7 +145,8 @@
     "2213338762",
     "2213340712",
     "2214140637",
-    "2215524812"
+    "2215524812",
+    "2217164914"
   ],
   "historical_backfill": {
     "version": 6,
@@ -710,6 +711,13 @@
         "frontendId": "69",
         "difficulty": "EASY",
         "lastSubmittedAt": "2026-12-13T16:15:32+00:00"
+      },
+      {
+        "titleSlug": "search-in-rotated-sorted-array",
+        "title": "Search in Rotated Sorted Array",
+        "frontendId": "33",
+        "difficulty": "MEDIUM",
+        "lastSubmittedAt": "2026-12-14T19:32:22+00:00"
       }
     ],
     "problem_index": 20,
@@ -830,13 +838,22 @@
       "2213338762",
       "2213340712",
       "2214140637",
-      "2215524812"
+      "2215524812",
+      "2217164914"
     ],
-    "day": "2026-12-13",
-    "problems_completed_today": 0,
-    "gemini_requests_used_today": 0,
+    "day": "2026-12-14",
+    "problems_completed_today": 1,
+    "gemini_requests_used_today": 1,
     "gemini_blocked_today": false,
     "pending_new_problems": [
+      {
+        "titleSlug": "sqrtx",
+        "title": "Sqrt(x)",
+        "submission_ids": [
+          "2216279153"
+        ],
+        "last_seen_timestamp": 1797178531
+      },
       {
         "titleSlug": "merge-sorted-array",
         "title": "Merge Sorted Array",
@@ -897,6 +914,7 @@
       "reverse-words-in-a-string",
       "reverse-words-in-a-string-iii",
       "rotate-list",
+      "search-in-rotated-sorted-array",
       "single-number",
       "sort-array-by-parity",
       "spiral-matrix",
@@ -908,7 +926,7 @@
       "valid-mountain-array",
       "valid-palindrome"
     ],
-    "live_monitor_cursor": 76,
+    "live_monitor_cursor": 55,
     "gemini_api_key_fingerprint": "b62547aacf7d0e48c1cf0dad93162ba1eda08fd97d007a3ae0ece8ed317c2e75"
   }
 }

@@ -1,0 +1,56 @@
+{
+  "number": 33,
+  "title": "Search in Rotated Sorted Array",
+  "difficulty": "Medium",
+  "language": "Java",
+  "languages": [
+    "Java"
+  ],
+  "folder": "0033-search-in-rotated-sorted-array",
+  "slug": "search-in-rotated-sorted-array",
+  "submission_id": "2217164914",
+  "runtime": 0,
+  "runtime_display": "0 ms",
+  "memory": 43476000,
+  "memory_display": "43.5 MB",
+  "solution_count": 1,
+  "solutions": [
+    {
+      "number": 1,
+      "filename": "solution.java",
+      "language": "Java",
+      "submission_id": "2217164914",
+      "submission_ids": [
+        "2217164914"
+      ],
+      "solution_hash": "b83585a53dea08caa0f20af5536d84a2694231d1b5d8485e79d754b56b185e9f",
+      "approach_key": "modified binary search",
+      "approach_name": "Modified Binary Search",
+      "runtime": 0,
+      "runtime_display": "0 ms",
+      "memory": 43476000,
+      "memory_display": "43.5 MB",
+      "analysis": {
+        "pattern": "Modified Binary Search",
+        "problem_summary": "Given a rotated sorted array of distinct integers and a target value, find and return the target's index in O(log n) time, or return -1 if it is not present.",
+        "intuition": "Even though the array has been rotated, dividing it at any middle element will always leave at least one half perfectly sorted. By comparing `nums[mid]` with `nums[right]`, we can determine whether the right half (`mid` to `right`) is sorted or if the left half (`left` to `mid`) is sorted. Once we identify the sorted half, we can check if `target` falls within its range; if it does, we narrow our search space to that half, and if it does not, we search the opposite half.",
+        "approach": [
+          "Initialize two pointers, `left` to `0` and `right` to `nums.length - 1`.",
+          "Execute a `while` loop as long as `left <= right`.",
+          "Calculate the middle index `mid = left + (right - left) / 2` to avoid integer overflow.",
+          "If `nums[mid]` equals `target`, return `mid` immediately.",
+          "If `nums[mid] <= nums[right]`, the right segment from `mid` to `right` is sorted. Check if `target` lies strictly between `nums[mid]` and `nums[right]` (inclusive of `nums[right]`). If so, move `left = mid + 1`; otherwise, move `right = mid - 1`.",
+          "If `nums[mid] > nums[right]`, the left segment from `left` to `mid` is sorted. Check if `target` lies between `nums[left]` and `nums[mid]` (inclusive of `nums[left]`). If so, move `right = mid - 1`; otherwise, move `left = mid + 1`.",
+          "If the loop terminates without finding `target`, return `-1`."
+        ],
+        "why_it_works": "At every step, splitting a rotated sorted array at `mid` guarantees that at least one of the two halves is standard strictly increasing sorted. Because a standard sorted subarray allows deterministic range checking (`val >= start && val <= end`), we can decisively determine whether the target lies within the sorted half or the unsorted half. This invariant ensures we eliminate half of the remaining search space during each iteration while preserving the target if it exists.",
+        "time_complexity": "O(log n)",
+        "space_complexity": "O(1)",
+        "key_takeaway": "When performing binary search on a rotated sorted array, leverage the property that at least one half of any subarray split is strictly sorted, allowing you to use simple range checks to discard half the search space at each step.",
+        "time_explanation": "Each iteration divides the search interval `[left, right]` in half, running in logarithmic time relative to the length of the array.",
+        "space_explanation": "The algorithm only uses a few primitive variables (`left`, `right`, `mid`) and operates directly on the input array without allocating extra memory."
+      }
+    }
+  ],
+  "historical_backfill_version": 6
+}
