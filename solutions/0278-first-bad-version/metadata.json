@@ -1,0 +1,55 @@
+{
+  "number": 278,
+  "title": "First Bad Version",
+  "difficulty": "Easy",
+  "language": "Java",
+  "languages": [
+    "Java"
+  ],
+  "folder": "0278-first-bad-version",
+  "slug": "first-bad-version",
+  "submission_id": "2217841067",
+  "runtime": 14,
+  "runtime_display": "14 ms",
+  "memory": 41392000,
+  "memory_display": "41.4 MB",
+  "solution_count": 1,
+  "solutions": [
+    {
+      "number": 1,
+      "filename": "solution.java",
+      "language": "Java",
+      "submission_id": "2217841067",
+      "submission_ids": [
+        "2217841067",
+        "2217850341"
+      ],
+      "solution_hash": "ed0b61c6079bfc18619fab916958b7182bfee578e1295eaeefe24e1d86dffbd7",
+      "approach_key": "binary-search",
+      "approach_name": "Binary Search",
+      "runtime": 14,
+      "runtime_display": "14 ms",
+      "memory": 41392000,
+      "memory_display": "41.4 MB",
+      "analysis": {
+        "pattern": "Binary Search",
+        "problem_summary": "Find the minimum version index in the range [1, n] that returns true for isBadVersion(version).",
+        "intuition": "Because any version after a bad version is also bad, the version statuses form a monotonic sequence of `[false, false, ..., true, true]`. This allows us to apply binary search to find the first `true` transition point efficiently.",
+        "approach": [
+          "Initialize pointers `left = 1` and `right = n` defining the search space.",
+          "Calculate `mid = left + (right - left) / 2` in each iteration to prevent integer overflow.",
+          "Check `isBadVersion(mid)`: if true, record `mid` as the potential first bad version and move `right = mid - 1` to search for an earlier bad version.",
+          "If false, the first bad version must be strictly after `mid`, so move `left = mid + 1`.",
+          "Return the recorded first bad version once the loop terminates."
+        ],
+        "why_it_works": "By halving the search space at each step based on the outcome of `isBadVersion(mid)`, we narrow down to the boundary between good and bad versions in logarithmic steps without missing the first bad version.",
+        "time_complexity": "O(log n)",
+        "space_complexity": "O(1)",
+        "key_takeaway": "When searching for a transition boundary in a monotonic space (e.g. false to true), binary search minimizes API calls down to O(log n).",
+        "time_explanation": "The search interval of size n is halved with each API call, requiring at most O(log n) calls to `isBadVersion`.",
+        "space_explanation": "The algorithm only tracks scalar variables (`left`, `right`, `mid`), operating in O(1) auxiliary space."
+      }
+    }
+  ],
+  "historical_backfill_version": 6
+}

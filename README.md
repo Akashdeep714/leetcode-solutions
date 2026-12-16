@@ -7,8 +7,8 @@
 
 | Metric | Count |
 |---|---:|
-| 🧩 Total Solved | **79** |
-| 🟢 Easy | **51** |
+| 🧩 Total Solved | **80** |
+| 🟢 Easy | **52** |
 | 🟡 Medium | **28** |
 | 🔴 Hard | **0** |
 
@@ -64,6 +64,7 @@
 | 237 | [Delete Node in a Linked List](solutions/0237-delete-node-in-a-linked-list/) | 🟡 Medium | Java | 1 |
 | 242 | [Valid Anagram](solutions/0242-valid-anagram/) | 🟢 Easy | Java | 2 |
 | 268 | [Missing Number](solutions/0268-missing-number/) | 🟢 Easy | Java | 2 |
+| 278 | [First Bad Version](solutions/0278-first-bad-version/) | 🟢 Easy | Java | 1 |
 | 283 | [Move Zeroes](solutions/0283-move-zeroes/) | 🟢 Easy | Java | 2 |
 | 328 | [Odd Even Linked List](solutions/0328-odd-even-linked-list/) | 🟡 Medium | Java | 1 |
 | 344 | [Reverse String](solutions/0344-reverse-string/) | 🟢 Easy | Java | 1 |

@@ -146,7 +146,9 @@
     "2213340712",
     "2214140637",
     "2215524812",
-    "2217164914"
+    "2217164914",
+    "2217841067",
+    "2217850341"
   ],
   "historical_backfill": {
     "version": 6,
@@ -718,6 +720,13 @@
         "frontendId": "33",
         "difficulty": "MEDIUM",
         "lastSubmittedAt": "2026-12-14T19:32:22+00:00"
+      },
+      {
+        "titleSlug": "first-bad-version",
+        "title": "First Bad Version",
+        "frontendId": "278",
+        "difficulty": "EASY",
+        "lastSubmittedAt": "2026-12-15T17:11:25+00:00"
       }
     ],
     "problem_index": 20,
@@ -839,9 +848,11 @@
       "2213340712",
       "2214140637",
       "2215524812",
-      "2217164914"
+      "2217164914",
+      "2217841067",
+      "2217850341"
     ],
-    "day": "2026-12-14",
+    "day": "2026-12-15",
     "problems_completed_today": 1,
     "gemini_requests_used_today": 1,
     "gemini_blocked_today": false,
@@ -883,6 +894,7 @@
       "find-first-and-last-position-of-element-in-sorted-array",
       "find-pivot-index",
       "find-the-index-of-the-first-occurrence-in-a-string",
+      "first-bad-version",
       "first-unique-character-in-a-string",
       "flatten-a-multilevel-doubly-linked-list",
       "group-anagrams",
@@ -926,7 +938,7 @@
       "valid-mountain-array",
       "valid-palindrome"
     ],
-    "live_monitor_cursor": 55,
+    "live_monitor_cursor": 33,
     "gemini_api_key_fingerprint": "b62547aacf7d0e48c1cf0dad93162ba1eda08fd97d007a3ae0ece8ed317c2e75"
   }
 }
