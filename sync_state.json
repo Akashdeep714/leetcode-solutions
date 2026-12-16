@@ -146,6 +146,7 @@
     "2213340712",
     "2214140637",
     "2215524812",
+    "2216279153",
     "2217164914",
     "2217841067",
     "2217850341"
@@ -848,23 +849,16 @@
       "2213340712",
       "2214140637",
       "2215524812",
+      "2216279153",
       "2217164914",
       "2217841067",
       "2217850341"
     ],
-    "day": "2026-12-15",
+    "day": "2026-12-16",
     "problems_completed_today": 1,
     "gemini_requests_used_today": 1,
     "gemini_blocked_today": false,
     "pending_new_problems": [
-      {
-        "titleSlug": "sqrtx",
-        "title": "Sqrt(x)",
-        "submission_ids": [
-          "2216279153"
-        ],
-        "last_seen_timestamp": 1797178531
-      },
       {
         "titleSlug": "merge-sorted-array",
         "title": "Merge Sorted Array",
@@ -930,6 +924,7 @@
       "single-number",
       "sort-array-by-parity",
       "spiral-matrix",
+      "sqrtx",
       "string-to-integer-atoi",
       "third-maximum-number",
       "top-k-frequent-elements",
@@ -938,7 +933,7 @@
       "valid-mountain-array",
       "valid-palindrome"
     ],
-    "live_monitor_cursor": 33,
+    "live_monitor_cursor": 11,
     "gemini_api_key_fingerprint": "b62547aacf7d0e48c1cf0dad93162ba1eda08fd97d007a3ae0ece8ed317c2e75"
   }
 }

@@ -7,8 +7,8 @@
 
 | Metric | Count |
 |---|---:|
-| 🧩 Total Solved | **80** |
-| 🟢 Easy | **52** |
+| 🧩 Total Solved | **81** |
+| 🟢 Easy | **53** |
 | 🟡 Medium | **28** |
 | 🔴 Hard | **0** |
 
@@ -39,6 +39,7 @@
 | 61 | [Rotate List](solutions/0061-rotate-list/) | 🟡 Medium | Java | 1 |
 | 66 | [Plus One](solutions/0066-plus-one/) | 🟢 Easy | Java | 1 |
 | 67 | [Add Binary](solutions/0067-add-binary/) | 🟢 Easy | Java | 2 |
+| 69 | [Sqrt(x)](solutions/0069-sqrt-x/) | 🟢 Easy | Java | 1 |
 | 118 | [Pascal's Triangle](solutions/0118-pascal-s-triangle/) | 🟢 Easy | Java | 2 |
 | 119 | [Pascal's Triangle II](solutions/0119-pascal-s-triangle-ii/) | 🟢 Easy | Java | 2 |
 | 121 | [Best Time to Buy and Sell Stock](solutions/0121-best-time-to-buy-and-sell-stock/) | 🟢 Easy | Java | 1 |
