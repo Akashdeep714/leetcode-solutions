@@ -149,7 +149,9 @@
     "2216279153",
     "2217164914",
     "2217841067",
-    "2217850341"
+    "2217850341",
+    "2218698819",
+    "2218700140"
   ],
   "historical_backfill": {
     "version": 6,
@@ -859,22 +861,15 @@
       "2216279153",
       "2217164914",
       "2217841067",
-      "2217850341"
+      "2217850341",
+      "2218698819",
+      "2218700140"
     ],
-    "day": "2026-12-16",
+    "day": "2026-12-17",
     "problems_completed_today": 1,
     "gemini_requests_used_today": 1,
     "gemini_blocked_today": false,
     "pending_new_problems": [
-      {
-        "titleSlug": "find-minimum-in-rotated-sorted-array",
-        "title": "Find Minimum in Rotated Sorted Array",
-        "submission_ids": [
-          "2218700140",
-          "2218698819"
-        ],
-        "last_seen_timestamp": 1797451340
-      },
       {
         "titleSlug": "merge-sorted-array",
         "title": "Merge Sorted Array",
@@ -902,6 +897,7 @@
       "find-all-numbers-disappeared-in-an-array",
       "find-duplicate-subtrees",
       "find-first-and-last-position-of-element-in-sorted-array",
+      "find-minimum-in-rotated-sorted-array",
       "find-pivot-index",
       "find-the-index-of-the-first-occurrence-in-a-string",
       "first-bad-version",
@@ -949,7 +945,7 @@
       "valid-mountain-array",
       "valid-palindrome"
     ],
-    "live_monitor_cursor": 48,
+    "live_monitor_cursor": 25,
     "gemini_api_key_fingerprint": "b62547aacf7d0e48c1cf0dad93162ba1eda08fd97d007a3ae0ece8ed317c2e75"
   }
 }

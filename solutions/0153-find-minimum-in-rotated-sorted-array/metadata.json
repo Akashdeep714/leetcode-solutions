@@ -1,0 +1,55 @@
+{
+  "number": 153,
+  "title": "Find Minimum in Rotated Sorted Array",
+  "difficulty": "Medium",
+  "language": "Java",
+  "languages": [
+    "Java"
+  ],
+  "folder": "0153-find-minimum-in-rotated-sorted-array",
+  "slug": "find-minimum-in-rotated-sorted-array",
+  "submission_id": "2218698819",
+  "runtime": 0,
+  "runtime_display": "0 ms",
+  "memory": 43108000,
+  "memory_display": "43.1 MB",
+  "solution_count": 1,
+  "solutions": [
+    {
+      "number": 1,
+      "filename": "solution.java",
+      "language": "Java",
+      "submission_id": "2218698819",
+      "submission_ids": [
+        "2218698819",
+        "2218700140"
+      ],
+      "solution_hash": "51f44b3406d44430bd68ca5ed56d19010c067657c6ae44a5ad647cffae209833",
+      "approach_key": "binary-search-compare-right",
+      "approach_name": "Binary Search Comparing Middle to Right Bound",
+      "runtime": 0,
+      "runtime_display": "0 ms",
+      "memory": 43108000,
+      "memory_display": "43.1 MB",
+      "analysis": {
+        "pattern": "Binary Search",
+        "problem_summary": "Find the minimum element in an array of unique integers sorted in ascending order and rotated between 1 and n times.",
+        "intuition": "In a rotated sorted array with unique elements, comparing the middle element `nums[mid]` with the rightmost element `nums[right]` indicates where the rotation pivot (minimum element) lies. If `nums[mid] > nums[right]`, the pivot must exist strictly to the right of `mid`. Otherwise, the minimum lies at `mid` or to its left.",
+        "approach": [
+          "Initialize two pointers: `left = 0` and `right = nums.length - 1`.",
+          "Iterate while `left < right`, calculating `mid = left + (right - left) / 2`.",
+          "If `nums[mid] > nums[right]`, narrow the search range to the right half by setting `left = mid + 1`.",
+          "Otherwise, narrow the search range to the left half including `mid` by setting `right = mid`.",
+          "Once `left == right`, return `nums[left]`, which points to the minimum element."
+        ],
+        "why_it_works": "Because the array was originally sorted before rotation and contains unique values, comparing `nums[mid]` to `nums[right]` deterministically identifies which half contains the unsorted drop point. Halving the search space at each iteration guarantees convergence to the absolute minimum in logarithmic steps.",
+        "time_complexity": "O(log n)",
+        "space_complexity": "O(1)",
+        "key_takeaway": "Comparing the middle element against the right boundary natively handles both rotated and non-rotated (fully sorted) arrays without requiring special case checks.",
+        "time_explanation": "The binary search loop eliminates half of the remaining search space during each iteration, executing in O(log n) total time.",
+        "space_explanation": "The algorithm operates in-place using only a constant number of primitive variables for index tracking."
+      }
+    }
+  ],
+  "historical_backfill_version": 6
+}
