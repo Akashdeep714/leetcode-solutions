@@ -728,6 +728,13 @@
         "frontendId": "278",
         "difficulty": "EASY",
         "lastSubmittedAt": "2026-12-15T17:11:25+00:00"
+      },
+      {
+        "titleSlug": "find-minimum-in-rotated-sorted-array",
+        "title": "Find Minimum in Rotated Sorted Array",
+        "frontendId": "153",
+        "difficulty": "MEDIUM",
+        "lastSubmittedAt": "2026-12-16T20:02:21+00:00"
       }
     ],
     "problem_index": 20,
@@ -933,7 +940,7 @@
       "valid-mountain-array",
       "valid-palindrome"
     ],
-    "live_monitor_cursor": 11,
+    "live_monitor_cursor": 71,
     "gemini_api_key_fingerprint": "b62547aacf7d0e48c1cf0dad93162ba1eda08fd97d007a3ae0ece8ed317c2e75"
   }
 }
