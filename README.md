@@ -7,9 +7,9 @@
 
 | Metric | Count |
 |---|---:|
-| 🧩 Total Solved | **82** |
+| 🧩 Total Solved | **83** |
 | 🟢 Easy | **53** |
-| 🟡 Medium | **29** |
+| 🟡 Medium | **30** |
 | 🔴 Hard | **0** |
 
 ---
@@ -85,6 +85,7 @@
 | 561 | [Array Partition](solutions/0561-array-partition/) | 🟢 Easy | Java | 2 |
 | 599 | [Minimum Index Sum of Two Lists](solutions/0599-minimum-index-sum-of-two-lists/) | 🟢 Easy | Java | 1 |
 | 652 | [Find Duplicate Subtrees](solutions/0652-find-duplicate-subtrees/) | 🟡 Medium | Java | 1 |
+| 658 | [Find K Closest Elements](solutions/0658-find-k-closest-elements/) | 🟡 Medium | Java | 1 |
 | 704 | [Binary Search](solutions/0704-binary-search/) | 🟢 Easy | Java | 1 |
 | 705 | [Design HashSet](solutions/0705-design-hashset/) | 🟢 Easy | Java | 1 |
 | 706 | [Design HashMap](solutions/0706-design-hashmap/) | 🟢 Easy | Java | 1 |

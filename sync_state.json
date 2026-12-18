@@ -151,7 +151,8 @@
     "2217841067",
     "2217850341",
     "2218698819",
-    "2218700140"
+    "2218700140",
+    "2219915061"
   ],
   "historical_backfill": {
     "version": 6,
@@ -737,6 +738,20 @@
         "frontendId": "153",
         "difficulty": "MEDIUM",
         "lastSubmittedAt": "2026-12-16T20:02:21+00:00"
+      },
+      {
+        "titleSlug": "find-peak-element",
+        "title": "Find Peak Element",
+        "frontendId": "162",
+        "difficulty": "MEDIUM",
+        "lastSubmittedAt": "2026-12-17T15:59:11+00:00"
+      },
+      {
+        "titleSlug": "find-k-closest-elements",
+        "title": "Find K Closest Elements",
+        "frontendId": "658",
+        "difficulty": "MEDIUM",
+        "lastSubmittedAt": "2026-12-18T15:24:07+00:00"
       }
     ],
     "problem_index": 20,
@@ -863,13 +878,22 @@
       "2217841067",
       "2217850341",
       "2218698819",
-      "2218700140"
+      "2218700140",
+      "2219915061"
     ],
-    "day": "2026-12-17",
+    "day": "2026-12-18",
     "problems_completed_today": 1,
     "gemini_requests_used_today": 1,
     "gemini_blocked_today": false,
     "pending_new_problems": [
+      {
+        "titleSlug": "find-peak-element",
+        "title": "Find Peak Element",
+        "submission_ids": [
+          "2219267655"
+        ],
+        "last_seen_timestamp": 1797523151
+      },
       {
         "titleSlug": "merge-sorted-array",
         "title": "Merge Sorted Array",
@@ -897,6 +921,7 @@
       "find-all-numbers-disappeared-in-an-array",
       "find-duplicate-subtrees",
       "find-first-and-last-position-of-element-in-sorted-array",
+      "find-k-closest-elements",
       "find-minimum-in-rotated-sorted-array",
       "find-pivot-index",
       "find-the-index-of-the-first-occurrence-in-a-string",
@@ -945,7 +970,7 @@
       "valid-mountain-array",
       "valid-palindrome"
     ],
-    "live_monitor_cursor": 25,
+    "live_monitor_cursor": 0,
     "gemini_api_key_fingerprint": "b62547aacf7d0e48c1cf0dad93162ba1eda08fd97d007a3ae0ece8ed317c2e75"
   }
 }

@@ -1,0 +1,55 @@
+{
+  "number": 658,
+  "title": "Find K Closest Elements",
+  "difficulty": "Medium",
+  "language": "Java",
+  "languages": [
+    "Java"
+  ],
+  "folder": "0658-find-k-closest-elements",
+  "slug": "find-k-closest-elements",
+  "submission_id": "2219915061",
+  "runtime": 5,
+  "runtime_display": "5 ms",
+  "memory": 47512000,
+  "memory_display": "47.5 MB",
+  "solution_count": 1,
+  "solutions": [
+    {
+      "number": 1,
+      "filename": "solution.java",
+      "language": "Java",
+      "submission_id": "2219915061",
+      "submission_ids": [
+        "2219915061"
+      ],
+      "solution_hash": "75b9e59609461bc7852d037bfd9f840845bb0133288b76bd4d08fd5ce4e758d6",
+      "approach_key": "binary search two pointers",
+      "approach_name": "Binary Search + Two Pointers",
+      "runtime": 5,
+      "runtime_display": "5 ms",
+      "memory": 47512000,
+      "memory_display": "47.5 MB",
+      "analysis": {
+        "pattern": "Binary Search + Two Pointers",
+        "problem_summary": "Find k closest integers to a target value x from a sorted array arr, maintaining ascending order and prioritizing smaller values when distances are equal.",
+        "intuition": "Because the array is already sorted, the elements closest to x will form a contiguous window around x's position. We can use binary search to locate the first element greater than or equal to x, setting up a pivot point. From this pivot, two pointers move outward to greedily select the closest available element at each step. By preferring the left pointer when absolute differences are equal, we automatically satisfy the tie-breaking rule that smaller values are preferred.",
+        "approach": [
+          "Check if k equals arr.length; if so, copy all array elements directly into the result list and return.",
+          "Perform binary search with left initialized to 0 and right to arr.length to find the first index where arr[mid] >= x.",
+          "Set left = right - 1, establishing two pointers where left points to the largest element smaller than x and right points to the smallest element greater than or equal to x.",
+          "Loop k times to expand the window: if left is out of bounds (-1), increment right; if right is out of bounds (arr.length), decrement left; otherwise, compare absolute differences |arr[right] - x| and |arr[left] - x|.",
+          "If arr[right] is strictly closer to x, increment right; otherwise (if arr[left] is closer or equal), decrement left.",
+          "After selecting k elements, iterate from index left + 1 to right - 1 and append each element to the result list res."
+        ],
+        "why_it_works": "Binary search correctly identifies the insertion index for x, ensuring the two pointers start at the elements closest to x. In each iteration, comparing the elements at left and right ensures that the next closest element is added to the selection. The non-strict inequality in the comparison defaults to decrementing left when distances are equal, preserving the requirement that smaller numbers win ties. Expanding outward exactly k times grows the window to contain the k overall closest elements.",
+        "time_complexity": "O(log n + k)",
+        "space_complexity": "O(k)",
+        "time_explanation": "Binary search finds the starting position in O(log n) time, and expanding the two pointers k times followed by copying elements to the output list takes O(k) time.",
+        "space_explanation": "The algorithm uses O(k) space to store and return the list of k closest elements.",
+        "key_takeaway": "When finding k closest elements in a sorted array, locate the target's position using binary search and then expand outward using two pointers in O(log n + k) time."
+      }
+    }
+  ],
+  "historical_backfill_version": 6
+}
