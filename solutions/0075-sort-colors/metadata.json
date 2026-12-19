@@ -1,0 +1,55 @@
+{
+  "number": 75,
+  "title": "Sort Colors",
+  "difficulty": "Medium",
+  "language": "Java",
+  "languages": [
+    "Java"
+  ],
+  "folder": "0075-sort-colors",
+  "slug": "sort-colors",
+  "submission_id": "2220713298",
+  "runtime": 3,
+  "runtime_display": "3 ms",
+  "memory": 42636000,
+  "memory_display": "42.6 MB",
+  "solution_count": 1,
+  "solutions": [
+    {
+      "number": 1,
+      "filename": "solution.java",
+      "language": "Java",
+      "submission_id": "2220713298",
+      "submission_ids": [
+        "2220713298"
+      ],
+      "solution_hash": "4ef9d11a2daed4a16f1e249e4ff1e98902e5d8d2dbb2db5c3fd44882aa7ea569",
+      "approach_key": "selection sort",
+      "approach_name": "Selection Sort",
+      "runtime": 3,
+      "runtime_display": "3 ms",
+      "memory": 42636000,
+      "memory_display": "42.6 MB",
+      "analysis": {
+        "pattern": "Selection Sort",
+        "problem_summary": "Given an array `nums` of $n$ elements colored 0 (red), 1 (white), or 2 (blue), sort the array in-place so that all 0s come first, followed by all 1s, and then all 2s.",
+        "intuition": "To sort the elements in-place without using library sort functions, we can repeatedly find the minimum element in the unsorted suffix of the array and swap it into its correct place at the front of that suffix. By advancing from left to right, the array becomes progressively sorted. While this standard brute-force Selection Sort works for any input, it treats the problem as a general comparison sort and does not exploit the constraint that there are only three distinct color values.",
+        "approach": [
+          "Iterate through the array with an outer loop variable `i` from `0` to `nums.length - 1` to define the start of the unsorted suffix.",
+          "Initialize `minIndex = i`, assuming the current position holds the smallest value in the remaining unsorted portion.",
+          "Run an inner loop with variable `j` from `i + 1` to `nums.length - 1` to scan the remainder of the array.",
+          "Compare `nums[j]` with `nums[minIndex]`, updating `minIndex = j` whenever a strictly smaller value is found.",
+          "After completing the inner loop scan, swap `nums[i]` with `nums[minIndex]` using a temporary variable `temp`.",
+          "Repeat this process until all positions from `0` to `n - 1` are placed in sorted order."
+        ],
+        "why_it_works": "Selection Sort maintains a loop invariant: at the start of iteration `i`, the subarray `nums[0...i-1]` contains the `i` smallest elements of the array in sorted order. The inner loop correctly finds the smallest element among `nums[i...n-1]`, and swapping it to index `i` preserves the invariant for `nums[0...i]`. Repeating this for all indices guarantees that all 0s, 1s, and 2s end up in non-decreasing order.",
+        "time_complexity": "O(n^2)",
+        "space_complexity": "O(1)",
+        "key_takeaway": "Selection Sort achieves in-place sorting using $O(1)$ extra space by repeatedly finding the minimum element, but for small key spaces (like 3 distinct colors), one-pass algorithms like the Dutch National Flag algorithm offer a more optimal $O(n)$ time complexity.",
+        "time_explanation": "The algorithm uses two nested loops resulting in $n(n-1)/2$ total comparisons, leading to a quadratic $O(n^2)$ time complexity.",
+        "space_explanation": "The array is mutated in-place using a constant number of local variables (`minIndex`, `temp`, `i`, `j`), requiring $O(1)$ auxiliary space."
+      }
+    }
+  ],
+  "historical_backfill_version": 6
+}
