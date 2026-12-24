@@ -769,6 +769,13 @@
         "frontendId": "147",
         "difficulty": "MEDIUM",
         "lastSubmittedAt": "2026-12-21T09:10:06+00:00"
+      },
+      {
+        "titleSlug": "minimum-absolute-difference",
+        "title": "Minimum Absolute Difference",
+        "frontendId": "1200",
+        "difficulty": "EASY",
+        "lastSubmittedAt": "2026-12-24T15:44:49+00:00"
       }
     ],
     "problem_index": 20,
@@ -985,7 +992,7 @@
       "valid-mountain-array",
       "valid-palindrome"
     ],
-    "live_monitor_cursor": 6,
+    "live_monitor_cursor": 66,
     "gemini_api_key_fingerprint": "b62547aacf7d0e48c1cf0dad93162ba1eda08fd97d007a3ae0ece8ed317c2e75"
   }
 }
