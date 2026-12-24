@@ -1,0 +1,55 @@
+{
+  "number": 1200,
+  "title": "Minimum Absolute Difference",
+  "difficulty": "Easy",
+  "language": "Java",
+  "languages": [
+    "Java"
+  ],
+  "folder": "1200-minimum-absolute-difference",
+  "slug": "minimum-absolute-difference",
+  "submission_id": "2224078914",
+  "runtime": 21,
+  "runtime_display": "21 ms",
+  "memory": 63344000,
+  "memory_display": "63.3 MB",
+  "solution_count": 1,
+  "solutions": [
+    {
+      "number": 1,
+      "filename": "solution.java",
+      "language": "Java",
+      "submission_id": "2224078914",
+      "submission_ids": [
+        "2224078914",
+        "2224081963",
+        "2224082535"
+      ],
+      "solution_hash": "13e64198a2114ee17076f75c6a7ec41ee5f07ad99b6fa3c0d78d537795ef95ba",
+      "approach_key": "sorting-adjacent-comparison",
+      "approach_name": "Sorting and Adjacent Difference Comparison",
+      "runtime": 21,
+      "runtime_display": "21 ms",
+      "memory": 63344000,
+      "memory_display": "63.3 MB",
+      "analysis": {
+        "pattern": "Sorting & Adjacent Scanning",
+        "problem_summary": "Find all pairs of elements with the minimum absolute difference in an array of distinct integers, returning them in ascending order.",
+        "intuition": "The absolute difference between any two numbers is minimized when the numbers are as close to each other as possible on the number line. Sorting the array places adjacent elements closest to each other, meaning the minimum absolute difference in the entire array must exist between a pair of consecutive elements in the sorted array.",
+        "approach": [
+          "Sort the array in ascending order using Java's built-in sorting method.",
+          "Iterate through adjacent consecutive elements (arr[i] and arr[i-1]) to compute the overall minimum absolute difference.",
+          "Iterate through adjacent elements again (or maintain dynamically) to collect all adjacent pairs whose difference matches the minimum difference.",
+          "Return the resulting list of paired elements."
+        ],
+        "why_it_works": "In a sorted array, for any indices i < j < k, the difference arr[k] - arr[i] is strictly greater than or equal to arr[j] - arr[i] and arr[k] - arr[j]. Therefore, non-adjacent elements can never have a smaller absolute difference than the adjacent elements between them. Checking only adjacent pairs in sorted order guarantees finding all minimal difference pairs.",
+        "time_complexity": "O(N log N)",
+        "space_complexity": "O(N)",
+        "key_takeaway": "Sorting reduces an O(N^2) search across all pair combinations into an O(N) linear scan over adjacent elements, taking advantage of ordering properties.",
+        "time_explanation": "Sorting the array of size N takes O(N log N) time. The subsequent scan(s) over adjacent elements take O(N) time. The overall time complexity is dominated by sorting, yielding O(N log N).",
+        "space_explanation": "Java's primitive array sort (Dual-Pivot Quicksort) requires O(log N) auxiliary space for the call stack. The output list requires up to O(N) space to store the pair results."
+      }
+    }
+  ],
+  "historical_backfill_version": 6
+}
