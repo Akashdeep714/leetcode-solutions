@@ -101,7 +101,7 @@
 | 977 | [Squares of a Sorted Array](solutions/0977-squares-of-a-sorted-array/) | 🟢 Easy | Java | 2 |
 | 1051 | [Height Checker](solutions/1051-height-checker/) | 🟢 Easy | Java | 2 |
 | 1089 | [Duplicate Zeros](solutions/1089-duplicate-zeros/) | 🟢 Easy | Java | 2 |
-| 1200 | [Minimum Absolute Difference](solutions/1200-minimum-absolute-difference/) | 🟢 Easy | Java | 1 |
+| 1200 | [Minimum Absolute Difference](solutions/1200-minimum-absolute-difference/) | 🟢 Easy | Java | 2 |
 | 1295 | [Find Numbers with Even Number of Digits](solutions/1295-find-numbers-with-even-number-of-digits/) | 🟢 Easy | Java | 4 |
 | 1299 | [Replace Elements with Greatest Element on Right Side](solutions/1299-replace-elements-with-greatest-element-on-right-side/) | 🟢 Easy | Java | 1 |
 | 1346 | [Check If N and Its Double Exist](solutions/1346-check-if-n-and-its-double-exist/) | 🟢 Easy | Java | 1 |

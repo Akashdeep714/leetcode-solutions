@@ -13,7 +13,7 @@
   "runtime_display": "21 ms",
   "memory": 63344000,
   "memory_display": "63.3 MB",
-  "solution_count": 1,
+  "solution_count": 2,
   "solutions": [
     {
       "number": 1,
@@ -26,8 +26,8 @@
         "2224082535"
       ],
       "solution_hash": "13e64198a2114ee17076f75c6a7ec41ee5f07ad99b6fa3c0d78d537795ef95ba",
-      "approach_key": "sorting-adjacent-comparison",
-      "approach_name": "Sorting and Adjacent Difference Comparison",
+      "approach_key": "sorting-and-adjacent-scan",
+      "approach_name": "Sorting and Linear Adjacent Scan",
       "runtime": 21,
       "runtime_display": "21 ms",
       "memory": 63344000,
@@ -48,6 +48,40 @@
         "key_takeaway": "Sorting reduces an O(N^2) search across all pair combinations into an O(N) linear scan over adjacent elements, taking advantage of ordering properties.",
         "time_explanation": "Sorting the array of size N takes O(N log N) time. The subsequent scan(s) over adjacent elements take O(N) time. The overall time complexity is dominated by sorting, yielding O(N log N).",
         "space_explanation": "Java's primitive array sort (Dual-Pivot Quicksort) requires O(log N) auxiliary space for the call stack. The output list requires up to O(N) space to store the pair results."
+      }
+    },
+    {
+      "number": 2,
+      "filename": "solution-2.java",
+      "language": "Java",
+      "submission_id": "2224694773",
+      "submission_ids": [
+        "2224694773"
+      ],
+      "solution_hash": "9ff7284ded56e3a3d085f79809eb3c494f04fadd6b42da92b893dc96d529c8ca",
+      "approach_key": "counting-sort-direct-indexing",
+      "approach_name": "Counting Sort / Direct Indexing Scan",
+      "runtime": 24,
+      "runtime_display": "24 ms",
+      "memory": 85400000,
+      "memory_display": "85.4 MB",
+      "analysis": {
+        "pattern": "Counting Sort / Frequency Array",
+        "problem_summary": "Find all pairs with the minimum absolute difference using non-comparison techniques.",
+        "intuition": "If the range of numbers $K = \\max(arr) - \\min(arr)$ is reasonable, we can achieve implicit sorting without comparisons by using a counting array. Marking present numbers in an array automatically maintains sorted order via array indices.",
+        "approach": [
+          "Find the minimum and maximum values in `arr` to determine the value range and calculate a shifting offset (`shift = min`).",
+          "Create a boolean/count array of size `max - min + 1` and mark indices corresponding to numbers present in `arr` (`counts[num - shift] = 1`).",
+          "Iterate linearly through the count array index by index. Maintain a variable `prev` tracking the index of the previously seen number.",
+          "For each present number `curr`, calculate the difference `diff = curr - prev`. Update `minDiff` and rebuild/append pairs accordingly.",
+          "Convert index offsets back to original numbers (`curr + shift`, `prev + shift`) when building the output pairs."
+        ],
+        "why_it_works": "Traversing the boolean array sequentially encounters numbers in strict numerical order without performing $O(n \\log n)$ comparison operations. Consecutive non-zero entries in this boolean array yield adjacent numbers in sorted order.",
+        "time_complexity": "O(n + K)",
+        "space_complexity": "O(K)",
+        "key_takeaway": "When input value ranges $K = \\max - \\min$ are limited, counting sort achieves linear time sorting by trading space for speed.",
+        "time_explanation": "Finding min and max values takes $O(n)$ time. Populating the counting array takes $O(n)$ time. Iterating through the counting array takes $O(K)$ time where $K = \\max(arr) - \\min(arr)$. Overall time complexity is $O(n + K)$.",
+        "space_explanation": "Allocates an auxiliary `counts` array of size $K + 1$ where $K = \\max(arr) - \\min(arr)$, yielding $O(K)$ auxiliary space complexity."
       }
     }
   ],
