@@ -7,9 +7,9 @@
 
 | Metric | Count |
 |---|---:|
-| 🧩 Total Solved | **87** |
+| 🧩 Total Solved | **88** |
 | 🟢 Easy | **54** |
-| 🟡 Medium | **33** |
+| 🟡 Medium | **34** |
 | 🔴 Hard | **0** |
 
 ---
@@ -55,6 +55,7 @@
 | 153 | [Find Minimum in Rotated Sorted Array](solutions/0153-find-minimum-in-rotated-sorted-array/) | 🟡 Medium | Java | 1 |
 | 160 | [Intersection of Two Linked Lists](solutions/0160-intersection-of-two-linked-lists/) | 🟢 Easy | Java | 4 |
 | 162 | [Find Peak Element](solutions/0162-find-peak-element/) | 🟡 Medium | Java | 1 |
+| 164 | [Maximum Gap](solutions/0164-maximum-gap/) | 🟡 Medium | Java | 1 |
 | 167 | [Two Sum II - Input Array Is Sorted](solutions/0167-two-sum-ii-input-array-is-sorted/) | 🟡 Medium | Java | 1 |
 | 189 | [Rotate Array](solutions/0189-rotate-array/) | 🟡 Medium | Java | 2 |
 | 202 | [Happy Number](solutions/0202-happy-number/) | 🟢 Easy | Java | 2 |

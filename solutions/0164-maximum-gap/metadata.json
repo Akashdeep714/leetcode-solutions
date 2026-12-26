@@ -1,0 +1,56 @@
+{
+  "number": 164,
+  "title": "Maximum Gap",
+  "difficulty": "Medium",
+  "language": "Java",
+  "languages": [
+    "Java"
+  ],
+  "folder": "0164-maximum-gap",
+  "slug": "maximum-gap",
+  "submission_id": "2225263164",
+  "runtime": 47,
+  "runtime_display": "47 ms",
+  "memory": 90364000,
+  "memory_display": "90.4 MB",
+  "solution_count": 1,
+  "solutions": [
+    {
+      "number": 1,
+      "filename": "solution.java",
+      "language": "Java",
+      "submission_id": "2225263164",
+      "submission_ids": [
+        "2225263164"
+      ],
+      "solution_hash": "9d41efb41b92aa1cc05824372da8030e4cd65210ac7c2925165d976f0f8872b9",
+      "approach_key": "sorting",
+      "approach_name": "Sorting",
+      "runtime": 47,
+      "runtime_display": "47 ms",
+      "memory": 90364000,
+      "memory_display": "90.4 MB",
+      "analysis": {
+        "pattern": "Sorting",
+        "problem_summary": "Find the maximum difference between any two consecutive elements in an array if it were sorted, returning 0 if the array contains fewer than two elements.",
+        "intuition": "To find the maximum gap between elements in sorted order, the most straightforward baseline approach is to explicitly sort the array first. Once sorted, any two elements that are adjacent in value will also be physically adjacent in the array. A single linear scan comparing consecutive elements `nums[i] - nums[i - 1]` is then sufficient to track the global maximum gap. Note that while this solution works correctly, it relies on comparison-based sorting rather than a linear-time technique like Bucket Sort or Radix Sort.",
+        "approach": [
+          "Check if the input array `nums` is `null` or contains fewer than 2 elements, returning `0` immediately if true.",
+          "Sort the input array `nums` in non-decreasing order using `Arrays.sort(nums)`.",
+          "Initialize `maxG` to the difference between the second and first elements (`nums[1] - nums[0]`).",
+          "Iterate through the array with a loop variable `i` starting from index `2` up to `nums.length - 1`.",
+          "Calculate the difference between the current element and its predecessor (`nums[i] - nums[i - 1]`).",
+          "Update `maxG` using `Math.max(maxG, nums[i] - nums[i - 1])` to maintain the largest gap found.",
+          "Return `maxG` after checking all consecutive pairs."
+        ],
+        "why_it_works": "Sorting places all array elements in monotonic order, ensuring that successive values in the array are true neighbors in numerical space. Because the maximum gap must occur between two adjacent values in sorted order, evaluating `nums[i] - nums[i - 1]` for all indices from `1` to `n - 1` checks every candidate gap and guarantees finding the maximum difference.",
+        "time_complexity": "O(n log n)",
+        "space_complexity": "O(log n)",
+        "key_takeaway": "Sorting simplifies adjacent difference problems into a linear scan, though achieving true linear time requires bucket or radix sorting methods.",
+        "time_explanation": "Java's built-in `Arrays.sort` for primitives takes O(n log n) time, which dominates the subsequent O(n) linear scan.",
+        "space_explanation": "Java's `Arrays.sort` for primitive arrays uses Dual-Pivot Quicksort, which requires O(log n) auxiliary call stack space."
+      }
+    }
+  ],
+  "historical_backfill_version": 6
+}
