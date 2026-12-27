@@ -1,0 +1,55 @@
+{
+  "number": 2343,
+  "title": "Query Kth Smallest Trimmed Number",
+  "difficulty": "Medium",
+  "language": "Java",
+  "languages": [
+    "Java"
+  ],
+  "folder": "2343-query-kth-smallest-trimmed-number",
+  "slug": "query-kth-smallest-trimmed-number",
+  "submission_id": "2226054804",
+  "runtime": 248,
+  "runtime_display": "248 ms",
+  "memory": 47628000,
+  "memory_display": "47.6 MB",
+  "solution_count": 1,
+  "solutions": [
+    {
+      "number": 1,
+      "filename": "solution.java",
+      "language": "Java",
+      "submission_id": "2226054804",
+      "submission_ids": [
+        "2226054804"
+      ],
+      "solution_hash": "c8eca1703a10291f340424ae7fb47741c7ed382fac4bc934a4c717db92124d51",
+      "approach_key": "brute force simulation stable sorting",
+      "approach_name": "Brute Force Simulation with Stable Sorting",
+      "runtime": 248,
+      "runtime_display": "248 ms",
+      "memory": 47628000,
+      "memory_display": "47.6 MB",
+      "analysis": {
+        "pattern": "Brute Force Simulation with Stable Sorting",
+        "problem_summary": "Given an array of equal-length numeric strings nums and queries of pairs [k, trim], return the original index of the k-th smallest number after trimming each string in nums to its last trim digits.",
+        "intuition": "Because all trimmed strings within a query have the exact same length, their lexicographical order matches their numeric order, avoiding any need to parse them into large integers. By pairing each trimmed suffix with its original index and sorting the pairs using a stable sort, equal trimmed values naturally preserve their original relative order. Processing each query independently by trimming, pairing, and sorting yields a straightforward brute-force simulation.",
+        "approach": [
+          "Initialize an integer array `res` of size `queries.length` to hold the answer for each query.",
+          "Iterate through each query `queries[i]`, unpacking `k = queries[i][0]` and `trim = queries[i][1]`.",
+          "Build a list of `Pair<String, Integer>` objects by taking the rightmost `trim` characters of each `nums[j]` using `substring(nums[j].length() - trim)` paired with original index `j`.",
+          "Sort the list lexicographically by the trimmed string key using `Collections.sort` and a custom comparator comparing `Pair.getKey()`.",
+          "Retrieve the `(k - 1)`-th element from the sorted list to get the `k`-th smallest trimmed entry.",
+          "Store the original index (`ele.getValue()`) into `res[i]` and return `res` after processing all queries."
+        ],
+        "why_it_works": "Numeric strings of equal length compare lexicographically in the exact same order as their numerical values, even when leading zeros are present. Java's `Collections.sort` uses TimSort, which is stable; when two trimmed strings are identical, their relative order is left unchanged, automatically satisfying the requirement that smaller original indices take precedence in tie-breaking.",
+        "time_complexity": "O(Q * N * L * log N)",
+        "space_complexity": "O(Q + N * L)",
+        "key_takeaway": "When comparing equal-length numeric strings, standard string lexicographical sorting matches integer order, and leveraging stable sort algorithms preserves original index order for tie-breaking.",
+        "time_explanation": "For each of the Q queries, creating N substring pairs of length up to L and sorting them using string comparisons takes O(N * L * log N) time, totaling O(Q * N * L * log N).",
+        "space_explanation": "The algorithm uses O(N * L) temporary memory per query to hold the N trimmed string pairs of length up to L, alongside an O(Q) output array."
+      }
+    }
+  ],
+  "historical_backfill_version": 6
+}

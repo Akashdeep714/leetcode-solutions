@@ -160,7 +160,8 @@
     "2224081963",
     "2224082535",
     "2224694773",
-    "2225263164"
+    "2225263164",
+    "2226054804"
   ],
   "historical_backfill": {
     "version": 6,
@@ -788,6 +789,13 @@
         "frontendId": "164",
         "difficulty": "MEDIUM",
         "lastSubmittedAt": "2026-12-26T15:09:25+00:00"
+      },
+      {
+        "titleSlug": "query-kth-smallest-trimmed-number",
+        "title": "Query Kth Smallest Trimmed Number",
+        "frontendId": "2343",
+        "difficulty": "MEDIUM",
+        "lastSubmittedAt": "2026-12-27T16:11:45+00:00"
       }
     ],
     "problem_index": 20,
@@ -923,11 +931,12 @@
       "2224081963",
       "2224082535",
       "2224694773",
-      "2225263164"
+      "2225263164",
+      "2226054804"
     ],
     "day": "2026-12-27",
-    "problems_completed_today": 0,
-    "gemini_requests_used_today": 0,
+    "problems_completed_today": 1,
+    "gemini_requests_used_today": 1,
     "gemini_blocked_today": false,
     "pending_new_problems": [
       {
@@ -987,6 +996,7 @@
       "palindrome-linked-list",
       "pascals-triangle",
       "pascals-triangle-ii",
+      "query-kth-smallest-trimmed-number",
       "remove-element",
       "remove-linked-list-elements",
       "remove-nth-node-from-end-of-list",
@@ -1011,7 +1021,7 @@
       "valid-mountain-array",
       "valid-palindrome"
     ],
-    "live_monitor_cursor": 51,
+    "live_monitor_cursor": 21,
     "gemini_api_key_fingerprint": "b62547aacf7d0e48c1cf0dad93162ba1eda08fd97d007a3ae0ece8ed317c2e75"
   }
 }

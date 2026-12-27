@@ -7,9 +7,9 @@
 
 | Metric | Count |
 |---|---:|
-| 🧩 Total Solved | **88** |
+| 🧩 Total Solved | **89** |
 | 🟢 Easy | **54** |
-| 🟡 Medium | **34** |
+| 🟡 Medium | **35** |
 | 🔴 Hard | **0** |
 
 ---
@@ -106,6 +106,7 @@
 | 1295 | [Find Numbers with Even Number of Digits](solutions/1295-find-numbers-with-even-number-of-digits/) | 🟢 Easy | Java | 4 |
 | 1299 | [Replace Elements with Greatest Element on Right Side](solutions/1299-replace-elements-with-greatest-element-on-right-side/) | 🟢 Easy | Java | 1 |
 | 1346 | [Check If N and Its Double Exist](solutions/1346-check-if-n-and-its-double-exist/) | 🟢 Easy | Java | 1 |
+| 2343 | [Query Kth Smallest Trimmed Number](solutions/2343-query-kth-smallest-trimmed-number/) | 🟡 Medium | Java | 1 |
 
 ---
 
