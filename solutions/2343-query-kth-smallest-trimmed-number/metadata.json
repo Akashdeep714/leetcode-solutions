@@ -13,7 +13,7 @@
   "runtime_display": "248 ms",
   "memory": 47628000,
   "memory_display": "47.6 MB",
-  "solution_count": 1,
+  "solution_count": 2,
   "solutions": [
     {
       "number": 1,
@@ -24,8 +24,8 @@
         "2226054804"
       ],
       "solution_hash": "c8eca1703a10291f340424ae7fb47741c7ed382fac4bc934a4c717db92124d51",
-      "approach_key": "brute force simulation stable sorting",
-      "approach_name": "Brute Force Simulation with Stable Sorting",
+      "approach_key": "per-query-substring-sorting",
+      "approach_name": "Per-Query Substring Extraction and Sorting",
       "runtime": 248,
       "runtime_display": "248 ms",
       "memory": 47628000,
@@ -48,6 +48,39 @@
         "key_takeaway": "When comparing equal-length numeric strings, standard string lexicographical sorting matches integer order, and leveraging stable sort algorithms preserves original index order for tie-breaking.",
         "time_explanation": "For each of the Q queries, creating N substring pairs of length up to L and sorting them using string comparisons takes O(N * L * log N) time, totaling O(Q * N * L * log N).",
         "space_explanation": "The algorithm uses O(N * L) temporary memory per query to hold the N trimmed string pairs of length up to L, alongside an O(Q) output array."
+      }
+    },
+    {
+      "number": 2,
+      "filename": "solution-2.java",
+      "language": "Java",
+      "submission_id": "2226905341",
+      "submission_ids": [
+        "2226905341"
+      ],
+      "solution_hash": "7e21b6e0d4a2046711d156c8171d20c758e609163021fcddc35bead7aabc2450",
+      "approach_key": "offline-radix-sort",
+      "approach_name": "Offline Radix Sort with Intermediate State Storage",
+      "runtime": 19,
+      "runtime_display": "19 ms",
+      "memory": 47272000,
+      "memory_display": "47.3 MB",
+      "analysis": {
+        "pattern": "Radix Sort (LSD)",
+        "problem_summary": "Find the k-th smallest element after trimming to the last 'trim' digits across multiple queries.",
+        "intuition": "Trimming to the rightmost `x` digits corresponds to evaluating string sorting up to position `x` from the right. Because Radix Sort processes digits from Least Significant Digit (LSD) to Most Significant Digit (MSD) in a stable manner, the state after the `i`-th digit pass gives the exact sorted order for `trim = i` for all strings.",
+        "approach": [
+          "Initialize an array of indices `[0, 1, ..., N-1]` representing the original indices.",
+          "Perform Least Significant Digit (LSD) Radix Sort (using stable Counting Sort on digits 0-9) digit by digit from right to left (position `w-1` down to `0`).",
+          "After completing counting sort for digit position `i` (which corresponds to `trim = i`), store a copy of the sorted indices array.",
+          "For each query `[k, trim]`, directly look up the result in O(1) time using the stored indices array at depth `trim - 1` and position `k - 1`."
+        ],
+        "why_it_works": "LSD Radix Sort is stable, meaning equal digit values retain their relative order from previous digit passes. Thus, the order after `trim` passes precisely reflects the stable sorted order of the numbers trimmed to their last `trim` digits.",
+        "time_complexity": "O(L * N + Q)",
+        "space_complexity": "O(L * N)",
+        "key_takeaway": "LSD Radix Sort is ideal for prefix/suffix sorting problems because its intermediate state after processing `k` digits from the right is identical to sorting by the last `k` digits.",
+        "time_explanation": "Precomputing the sorted order for all trim lengths requires L passes of counting sort over N elements, taking O(L * N) time. Each of the Q queries is then answered in O(1) time via direct array lookup, resulting in total O(L * N + Q) time.",
+        "space_explanation": "Storing the permutation array of size N for each of the L possible trim lengths requires O(L * N) space."
       }
     }
   ],
