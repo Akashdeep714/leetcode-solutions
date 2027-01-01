@@ -7,8 +7,8 @@
 
 | Metric | Count |
 |---|---:|
-| 🧩 Total Solved | **89** |
-| 🟢 Easy | **54** |
+| 🧩 Total Solved | **90** |
+| 🟢 Easy | **55** |
 | 🟡 Medium | **35** |
 | 🔴 Hard | **0** |
 
@@ -79,6 +79,7 @@
 | 350 | [Intersection of Two Arrays II](solutions/0350-intersection-of-two-arrays-ii/) | 🟢 Easy | Java | 2 |
 | 380 | [Insert Delete GetRandom O(1)](solutions/0380-insert-delete-getrandom-o-1/) | 🟡 Medium | Java | 1 |
 | 387 | [First Unique Character in a String](solutions/0387-first-unique-character-in-a-string/) | 🟢 Easy | Java | 1 |
+| 412 | [Fizz Buzz](solutions/0412-fizz-buzz/) | 🟢 Easy | Java | 1 |
 | 414 | [Third Maximum Number](solutions/0414-third-maximum-number/) | 🟢 Easy | Java | 2 |
 | 430 | [Flatten a Multilevel Doubly Linked List](solutions/0430-flatten-a-multilevel-doubly-linked-list/) | 🟡 Medium | Java | 1 |
 | 448 | [Find All Numbers Disappeared in an Array](solutions/0448-find-all-numbers-disappeared-in-an-array/) | 🟢 Easy | Java | 2 |

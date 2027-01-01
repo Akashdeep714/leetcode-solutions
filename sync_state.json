@@ -162,7 +162,8 @@
     "2224694773",
     "2225263164",
     "2226054804",
-    "2226905341"
+    "2226905341",
+    "2229072392"
   ],
   "historical_backfill": {
     "version": 6,
@@ -941,21 +942,14 @@
       "2224694773",
       "2225263164",
       "2226054804",
-      "2226905341"
+      "2226905341",
+      "2229072392"
     ],
     "day": "2026-12-31",
-    "problems_completed_today": 0,
-    "gemini_requests_used_today": 0,
+    "problems_completed_today": 1,
+    "gemini_requests_used_today": 1,
     "gemini_blocked_today": false,
     "pending_new_problems": [
-      {
-        "titleSlug": "fizz-buzz",
-        "title": "Fizz Buzz",
-        "submission_ids": [
-          "2229072392"
-        ],
-        "last_seen_timestamp": 1798742810
-      },
       {
         "titleSlug": "merge-sorted-array",
         "title": "Merge Sorted Array",
@@ -990,6 +984,7 @@
       "find-the-index-of-the-first-occurrence-in-a-string",
       "first-bad-version",
       "first-unique-character-in-a-string",
+      "fizz-buzz",
       "flatten-a-multilevel-doubly-linked-list",
       "group-anagrams",
       "happy-number",
@@ -1038,7 +1033,7 @@
       "valid-mountain-array",
       "valid-palindrome"
     ],
-    "live_monitor_cursor": 50,
+    "live_monitor_cursor": 19,
     "gemini_api_key_fingerprint": "b62547aacf7d0e48c1cf0dad93162ba1eda08fd97d007a3ae0ece8ed317c2e75"
   }
 }

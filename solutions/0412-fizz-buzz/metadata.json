@@ -1,0 +1,56 @@
+{
+  "number": 412,
+  "title": "Fizz Buzz",
+  "difficulty": "Easy",
+  "language": "Java",
+  "languages": [
+    "Java"
+  ],
+  "folder": "0412-fizz-buzz",
+  "slug": "fizz-buzz",
+  "submission_id": "2229072392",
+  "runtime": 3,
+  "runtime_display": "3 ms",
+  "memory": 47152000,
+  "memory_display": "47.2 MB",
+  "solution_count": 1,
+  "solutions": [
+    {
+      "number": 1,
+      "filename": "solution.java",
+      "language": "Java",
+      "submission_id": "2229072392",
+      "submission_ids": [
+        "2229072392"
+      ],
+      "solution_hash": "c6b87e383d92a3154a034d364cc2defe6f2a21ed0d70c15abf2ad69a38f56dd5",
+      "approach_key": "simulation",
+      "approach_name": "Simulation",
+      "runtime": 3,
+      "runtime_display": "3 ms",
+      "memory": 47152000,
+      "memory_display": "47.2 MB",
+      "analysis": {
+        "pattern": "Simulation",
+        "problem_summary": "Generate a 1-indexed list of strings for numbers from 1 to n, replacing multiples of 3 with 'Fizz', multiples of 5 with 'Buzz', multiples of both with 'FizzBuzz', and keeping the rest as numbers.",
+        "intuition": "Instead of using separate conditional branches for each combination (such as explicitly checking for divisibility by 15), we can build the string dynamically. If a number is divisible by 3, we append 'Fizz'; if it is also divisible by 5, appending 'Buzz' naturally creates 'FizzBuzz'. If neither condition matches, the string remains empty, signaling that the integer itself should be converted to a string.",
+        "approach": [
+          "Initialize an empty list res to store the output string elements.",
+          "Loop through each integer i from 1 up to n.",
+          "For each integer i, create a temporary string out initialized to an empty string literal \"\".",
+          "Check if i % 3 == 0; if true, append \"Fizz\" to out.",
+          "Check if i % 5 == 0; if true, append \"Buzz\" to out.",
+          "If out remains empty (out == \"\"), assign out to the string representation of i using Integer.toString(i).",
+          "Add out to the res list and return res after the loop completes."
+        ],
+        "why_it_works": "Appending strings based on divisibility by 3 and 5 inherently handles all four cases: numbers divisible only by 3 get \"Fizz\", only by 5 get \"Buzz\", and by both get \"FizzBuzz\". If a number is divisible by neither 3 nor 5, out remains unchanged from the literal \"\", allowing the equality check out == \"\" to succeed and set out to the integer's string representation.",
+        "time_complexity": "O(n)",
+        "space_complexity": "O(n)",
+        "time_explanation": "The algorithm processes each integer from 1 to n once with constant-time modular arithmetic and string operations.",
+        "space_explanation": "An array list of size n is created and populated to store all result strings.",
+        "key_takeaway": "Building strings incrementally based on modular conditions cleanly handles combined divisibility rules without needing duplicate or nested conditional checks."
+      }
+    }
+  ],
+  "historical_backfill_version": 6
+}
