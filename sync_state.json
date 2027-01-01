@@ -797,6 +797,13 @@
         "frontendId": "2343",
         "difficulty": "MEDIUM",
         "lastSubmittedAt": "2026-12-27T16:11:45+00:00"
+      },
+      {
+        "titleSlug": "fizz-buzz",
+        "title": "Fizz Buzz",
+        "frontendId": "412",
+        "difficulty": "EASY",
+        "lastSubmittedAt": "2026-12-31T18:46:51+00:00"
       }
     ],
     "problem_index": 20,
@@ -942,6 +949,14 @@
     "gemini_blocked_today": false,
     "pending_new_problems": [
       {
+        "titleSlug": "fizz-buzz",
+        "title": "Fizz Buzz",
+        "submission_ids": [
+          "2229072392"
+        ],
+        "last_seen_timestamp": 1798742810
+      },
+      {
         "titleSlug": "merge-sorted-array",
         "title": "Merge Sorted Array",
         "submission_ids": [
@@ -1023,7 +1038,7 @@
       "valid-mountain-array",
       "valid-palindrome"
     ],
-    "live_monitor_cursor": 81,
+    "live_monitor_cursor": 50,
     "gemini_api_key_fingerprint": "b62547aacf7d0e48c1cf0dad93162ba1eda08fd97d007a3ae0ece8ed317c2e75"
   }
 }
