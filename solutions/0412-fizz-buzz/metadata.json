@@ -13,7 +13,7 @@
   "runtime_display": "3 ms",
   "memory": 47152000,
   "memory_display": "47.2 MB",
-  "solution_count": 1,
+  "solution_count": 2,
   "solutions": [
     {
       "number": 1,
@@ -24,8 +24,8 @@
         "2229072392"
       ],
       "solution_hash": "c6b87e383d92a3154a034d364cc2defe6f2a21ed0d70c15abf2ad69a38f56dd5",
-      "approach_key": "simulation",
-      "approach_name": "Simulation",
+      "approach_key": "string-concatenation",
+      "approach_name": "String Concatenation via Direct Modulo Checks",
       "runtime": 3,
       "runtime_display": "3 ms",
       "memory": 47152000,
@@ -49,6 +49,41 @@
         "time_explanation": "The algorithm processes each integer from 1 to n once with constant-time modular arithmetic and string operations.",
         "space_explanation": "An array list of size n is created and populated to store all result strings.",
         "key_takeaway": "Building strings incrementally based on modular conditions cleanly handles combined divisibility rules without needing duplicate or nested conditional checks."
+      }
+    },
+    {
+      "number": 2,
+      "filename": "solution-2.java",
+      "language": "Java",
+      "submission_id": "2229768729",
+      "submission_ids": [
+        "2229768729"
+      ],
+      "solution_hash": "6507fbb8e9ad1ba59f79082dde5abdc6f9593c76afef9325a4e9b0e0240d9f4f",
+      "approach_key": "hash-map-data-driven",
+      "approach_name": "Data-Driven Approach with Hash Map",
+      "runtime": 5,
+      "runtime_display": "5 ms",
+      "memory": 46692000,
+      "memory_display": "46.7 MB",
+      "analysis": {
+        "pattern": "Hash Table / Data-Driven Simulation",
+        "problem_summary": "Generate a 1-indexed string array from 1 to n applying replacement rules based on divisibility by registered keys.",
+        "intuition": "If the problem requirement expands to include more mappings (e.g., 7 -> 'Jazz'), hardcoding `if` conditions becomes messy and error-prone. Mapping divisors to their corresponding word in a hash table decouples the mapping rules from the iteration logic.",
+        "approach": [
+          "Populate a Hash Map with mappings from integer divisors to string replacements (e.g., 3 -> 'Fizz', 5 -> 'Buzz').",
+          "Maintain an ordered list of divisors to dictate the string concatenation order.",
+          "Iterate from 1 to n.",
+          "For each number, iterate through the list of divisors. If divisible, retrieve the corresponding string from the map and append it.",
+          "If the result string remains empty, convert the number to a string.",
+          "Append the final string to the result list."
+        ],
+        "why_it_works": "Iterating over the mapping dictionary dynamicizes the divisibility checks, ensuring any number of arbitrary rules can be evaluated in sequence without altering the core loop logic.",
+        "time_complexity": "O(n)",
+        "space_complexity": "O(1)",
+        "key_takeaway": "Decoupling logic from data via Hash Maps allows rules to be added or modified dynamically without changing the control flow structure.",
+        "time_explanation": "For each of the n iterations, we perform a fixed number of operations equal to the number of rules stored in the map (which is a constant, 2). Thus, overall time complexity is O(n).",
+        "space_explanation": "The auxiliary space used by the HashMap and key list is fixed and independent of n, requiring O(1) auxiliary space beyond the output list."
       }
     }
   ],
